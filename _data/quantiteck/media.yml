@@ -1,0 +1,15 @@
+neopoultry:
+  duration: 20
+  detail: neopoultry-route
+  detail_width: 1152
+  detail_height: 582
+neosolar:
+  duration: 24
+  detail: neosolar-brush
+  detail_width: 604
+  detail_height: 410
+palletising:
+  duration: 14
+  detail: palletising-gripper
+  detail_width: 960
+  detail_height: 540

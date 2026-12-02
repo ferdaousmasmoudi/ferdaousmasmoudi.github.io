@@ -1,0 +1,55 @@
+root: /projects/quantiteck/
+language_name: Français
+seconds: s
+enlarge: Agrandir l’image
+title: Projets de QUANTITECK
+intro: "Un robot parcourt un poulailler, une brosse suit une rangée de panneaux solaires, une pince dépose un sac sur une palette. Ces trois projets montrent comment l’équipe aborde un geste d’ingénierie dans son environnement de travail."
+all_projects: Projets de recherche
+languages: Langue
+open: Voir le projet
+more: Autres projets de QUANTITECK
+watch: Voir l’extrait
+collaborate: Échanger avec Ferdaous Masmoudi
+projects:
+  - slug: neopoultry
+    name: NeoPoultry
+    subject: Une ronde à hauteur des volailles
+    kind: Essai en élevage
+    summary: Un robot à chenilles circule entre les lignes de mangeoires et d’abreuvoirs. Son parcours sert de repère pour comparer l’ambiance d’un couloir à l’autre.
+    alt: Le robot blanc à chenilles entre deux lignes d’équipement, au milieu des volailles.
+    sections:
+      - title: Que mesure-t-on le long d’un couloir ?
+        text: Une température moyenne pour tout le bâtiment peut masquer un écart local. La fiche NeoPoultry v1.0 décrit des relevés de température, d’humidité, de luminosité et un indicateur global de qualité de l’air à hauteur des animaux. Chaque relevé est associé à une heure et à une position sur le parcours.
+      - title: Retrouver une mesure sur la carte
+        text: L’éleveur peut définir une tournée sur le plan du bâtiment. Dans l’exemple de l’interface, le trajet passe d’un couloir au suivant entre les lignes d’équipement. Les rapports décrits dans la fiche regroupent les mesures par couloir et par jour pour comparer leurs moyennes et leur dispersion.
+    video_caption: Le prototype filmé de face, puis de côté, circule sur la litière au milieu du lot.
+    detail_alt: Exemple d’écran de supervision avec le tracé de la tournée et la position du robot dans le troisième couloir.
+    detail_caption: Exemple de carte dans la fiche NeoPoultry v1.0. Le tracé vert situe le robot par rapport aux mangeoires et aux lignes d’abreuvement.
+  - slug: neosolar
+    name: NeoSolar
+    subject: Nettoyer une rangée de panneaux photovoltaïques
+    kind: Simulation 3D · v3.5
+    summary: La simulation met en scène deux gestes de nettoyage, le brossage à sec d’une rangée et un passage localisé à l’eau sur une salissure.
+    alt: Vue du modèle 3D du robot à côté d’une rangée inclinée de modules photovoltaïques, bras déployé.
+    sections:
+      - title: Suivre le plan des modules
+        text: Dans le scénario v3.5, le véhicule rejoint la borne de remplissage avant de se placer le long d’une rangée. Le bras règle la hauteur et l’inclinaison de deux brosses pour les amener au contact du verre. Le véhicule avance pendant que les brosses balaient la surface à sec.
+      - title: Traiter une salissure localisée
+        text: Le scénario introduit une fiente d’oiseau sur un module. La détection déclenche un arrêt, puis une brosse circulaire intervient avec un apport d’eau localisé. Une raclette repasse sur la zone et le véhicule reprend sa trajectoire. Le demi-tour en bout de rangée prépare le passage suivant.
+    video_caption: Extraits de la démonstration numérique v3.5, de la borne de remplissage au demi-tour en bout de rangée.
+    detail_alt: Gros plan du disque de nettoyage au contact du panneau dans la simulation.
+    detail_caption: Détail de la simulation. Le disque intervient sur une zone précise du verre pendant que le véhicule est à l’arrêt.
+  - slug: palletising
+    name: Palettiseur de sacs
+    subject: Du convoyeur à la palette
+    kind: Étude de conception · simulation 3D
+    summary: Un portique à quatre axes prend un sac fermé en sortie d’ensachage, l’oriente et le dépose à la position prévue dans la couche.
+    alt: Vue d’ensemble du modèle de la cellule de palettisation avec le convoyeur, le portique et la palette.
+    sections:
+      - title: Prendre le sac et l’orienter
+        text: Le convoyeur présente le sac sur une table de prise. Deux peignes pivotants se referment sous la charge, puis le portique la soulève. Trois axes de translation assurent le déplacement jusqu’à la palette. Un axe de rotation oriente le sac avant l’ouverture de la pince.
+      - title: Relier la cadence au temps de cycle
+        text: L’étude de dimensionnement de novembre 2026 fixe un objectif de 400 sacs de 50 kg par heure en marche automatique, soit 9 secondes par sac. Le calcul exclut les arrêts et les changements de palette. La cadence reste un objectif de simulation à valider sur machine.
+    video_caption: Séquence extraite du modèle de conception. On y suit l’arrivée d’un sac, sa prise, son transfert puis un état ultérieur de l’empilage.
+    detail_alt: Vue rapprochée de la pince à peignes au poste de prise du modèle 3D.
+    detail_caption: La pince à deux peignes au-dessus de la table de prise, dans le modèle de conception. Le grillage est masqué dans cette vue pour laisser apparaître le mécanisme.

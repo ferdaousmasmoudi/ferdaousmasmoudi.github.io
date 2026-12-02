@@ -70,6 +70,7 @@ social: true
           <article class="welcome-card">
             <h3>NEOPOULTRY — Robotics for Food Security</h3>
             <p>A mobile robotics development project for smart poultry farming, combining environmental monitoring, autonomous navigation and litter management. We welcome discussions on pilot deployments, industrial partnerships and technology commercialization.</p>
+            <a class="cc-link" href="{{ '/projects/quantiteck/en/neopoultry/' | relative_url }}">Watch the poultry house field trial</a>
           </article>
           <article class="welcome-card">
             <h3>FLOTTANT — Marine Energy Innovation</h3>
@@ -78,6 +79,11 @@ social: true
           <article class="welcome-card">
             <h3>QUANTITECK — Applied Engineering R&amp;D</h3>
             <p>Robotics, intelligent embedded systems, industrial IoT and multidisciplinary engineering solutions.</p>
+            <p><strong>Project portfolio</strong><br>
+              <a href="{{ '/projects/quantiteck/' | relative_url }}" lang="fr" hreflang="fr">Français</a> ·
+              <a href="{{ '/projects/quantiteck/en/' | relative_url }}" lang="en" hreflang="en">English</a> ·
+              <a href="{{ '/projects/quantiteck/ar/' | relative_url }}" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+            </p>
           </article>
           <article class="welcome-card">
             <h3>Academic &amp; Industrial Partnerships</h3>

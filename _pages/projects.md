@@ -18,6 +18,16 @@ nav_order: 3
     </p>
   </div>
 
+  <section class="projects-page-head">
+    <h2>QUANTITECK project portfolio</h2>
+    <p>Watch NeoPoultry inside a poultry house and explore the engineering simulations behind NeoSolar and a four-axis bag palletiser.</p>
+    <p>
+      <a href="{{ '/projects/quantiteck/' | relative_url }}" lang="fr" hreflang="fr">Français</a> ·
+      <a href="{{ '/projects/quantiteck/en/' | relative_url }}" lang="en" hreflang="en">English</a> ·
+      <a href="{{ '/projects/quantiteck/ar/' | relative_url }}" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+    </p>
+  </section>
+
   <section class="projects-card-grid">
 
     <article class="project-card">
@@ -130,6 +140,7 @@ nav_order: 3
         <li>Environmental monitoring and decision support</li>
         <li>Real-time sensing and intelligent supervision</li>
       </ul>
+      <a href="{{ '/projects/quantiteck/en/neopoultry/' | relative_url }}">Explore NeoPoultry</a>
     </article>
 
     <article class="project-card">

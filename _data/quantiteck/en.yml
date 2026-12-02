@@ -1,0 +1,55 @@
+root: /projects/quantiteck/en/
+language_name: English
+seconds: s
+enlarge: Enlarge image
+title: QUANTITECK projects
+intro: "A robot moves through a poultry house, a brush follows a row of solar panels, and a gripper sets a bag onto a pallet. These three projects show how the team designs each movement around the place where it happens."
+all_projects: Research projects
+languages: Language
+open: View project
+more: More QUANTITECK projects
+watch: Watch the clip
+collaborate: Contact Ferdaous Masmoudi
+projects:
+  - slug: neopoultry
+    name: NeoPoultry
+    subject: A patrol at bird level
+    kind: Poultry house field trial
+    summary: A tracked robot moves between feeder and drinker lines. Its route provides a reference for comparing environmental readings from one aisle to the next.
+    alt: A white tracked robot among chickens between two equipment lines in a poultry house.
+    sections:
+      - title: What can one aisle tell us?
+        text: A house-wide temperature average can hide a local difference. The NeoPoultry v1.0 specification describes taking temperature, humidity, light and an overall air-quality reading at bird level. Each reading is tagged with its time and position along the route.
+      - title: Finding a reading on the map
+        text: The farmer can define a patrol on a floor plan. In the example interface, the route turns from one aisle into the next between the equipment lines. The reports described in the specification group readings by aisle and day so the farmer can compare both averages and variation.
+    video_caption: Front and side views of the prototype as it moves across the litter among the birds.
+    detail_alt: Example supervision screen with the patrol route and the robot’s position in the third aisle.
+    detail_caption: Example route map from the NeoPoultry v1.0 specification. The green line locates the robot relative to the feeders and drinker lines.
+  - slug: neosolar
+    name: NeoSolar
+    subject: Cleaning a row of photovoltaic panels
+    kind: 3D simulation · v3.5
+    summary: The simulation shows two cleaning actions, a dry brushing pass along the row and a local wet-cleaning cycle on a single soiled spot.
+    alt: A 3D view of the robot beside a tilted row of photovoltaic modules with its cleaning arm extended.
+    sections:
+      - title: Following the plane of the modules
+        text: In the v3.5 scenario, the vehicle visits a filling station before moving alongside a row. The arm adjusts the height and angle of two brushes to bring them into contact with the glass. The vehicle advances while the brushes sweep the surface dry.
+      - title: Stopping for one spot
+        text: The scenario introduces a bird dropping on a module. Detection triggers a stop, then a disc brush works on the spot with a local spray of water. A squeegee passes over the area before the vehicle resumes its route. At the end of the row, the vehicle turns for the next pass.
+    video_caption: Excerpts from the v3.5 digital demonstration, from the filling station to the turn at the end of a row.
+    detail_alt: Close-up of the disc brush against the glass in the simulation.
+    detail_caption: A detail from the simulation. The disc treats one spot on the glass while the vehicle is stationary.
+  - slug: palletising
+    name: Bag palletiser
+    subject: From conveyor to pallet
+    kind: Design study · 3D simulation
+    summary: A four-axis gantry picks up a sealed bag at the end of a bagging line, turns it and places it in the intended position in the layer.
+    alt: Overview of the modelled palletising cell with its conveyor, gantry and pallet.
+    sections:
+      - title: Picking up and orienting a bag
+        text: The conveyor presents a bag on a pickup table. Two pivoting combs close beneath the load, then the gantry lifts it. Three linear axes carry it to the pallet. A rotary axis sets the bag’s orientation before the gripper opens.
+      - title: Translating throughput into cycle time
+        text: The November 2026 sizing study sets a design target of 400 bags per hour in automatic operation, at 50 kg per bag. That allows 9 seconds per bag and excludes stoppages and pallet changes. The figure is a simulation target awaiting measurement on a machine.
+    video_caption: A sequence from the design model follows one bag through arrival, pickup and transfer, then shows the stack at a later stage.
+    detail_alt: Close view of the comb gripper at the pickup station in the 3D model.
+    detail_caption: The two-comb gripper above the pickup table in the design model. The mesh guard is hidden in this view to show the mechanism.
