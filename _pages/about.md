@@ -61,6 +61,35 @@ social: true
         </a>
       </div>
 
+      <section class="core-contrib" id="collaboration">
+        <div class="cc-head">
+          <h2 class="cc-title">Innovation &amp; International Collaboration</h2>
+          <p class="cc-subtitle">Connecting engineering research, industrial innovation and education through collaborative technology development.</p>
+        </div>
+        <div class="welcome-grid">
+          <article class="welcome-card">
+            <h3>NEOPOULTRY — Robotics for Food Security</h3>
+            <p>A mobile robotics development project for smart poultry farming, combining environmental monitoring, autonomous navigation and litter management. We welcome discussions on pilot deployments, industrial partnerships and technology commercialization.</p>
+          </article>
+          <article class="welcome-card">
+            <h3>FLOTTANT — Marine Energy Innovation</h3>
+            <p>Postdoctoral research within INTERREG NEXT Italy–Tunisia, focused on marine energy harvesting, autonomous instrumentation, modeling and experimental validation.</p>
+          </article>
+          <article class="welcome-card">
+            <h3>QUANTITECK — Applied Engineering R&amp;D</h3>
+            <p>Robotics, intelligent embedded systems, industrial IoT and multidisciplinary engineering solutions.</p>
+          </article>
+          <article class="welcome-card">
+            <h3>Academic &amp; Industrial Partnerships</h3>
+            <p>Open to joint research, university teaching collaborations, engineering education, technology transfer and industrial R&amp;D partnerships, including opportunities in the UAE and internationally.</p>
+          </article>
+        </div>
+        <div class="home-cta">
+          <a class="home-btn primary" href="mailto:ferdaous.masmoudi@gmail.com?subject=International%20collaboration">Discuss a collaboration</a>
+          <a class="home-btn secondary" href="https://quantiteck.com/">QUANTITECK</a>
+        </div>
+      </section>
+
       <section class="core-contrib">
         <div class="cc-head">
           <h2 class="cc-title">PhD Thesis — Foundational Research Contributions</h2>
