@@ -19,7 +19,16 @@ layout: default
         {% assign translation = site.data.quantiteck[code] %}
         {% assign target = translation.root %}
         {% if project %}{% assign target = target | append: project.slug | append: '/' %}{% endif %}
-        <a href="{{ target | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if code == page.lang %} aria-current="page"{% endif %}>{{ translation.language_name }}</a>
+        <a
+          href="{{ target | relative_url }}"
+          lang="{{ code }}"
+          hreflang="{{ code }}"
+          {% if code == page.lang %}
+            aria-current="page"
+          {% endif %}
+        >
+          {{- translation.language_name -}}
+        </a>
       {% endfor %}
     </nav>
   </div>
@@ -27,34 +36,66 @@ layout: default
     <article>
       <header class="qt-intro">
         <p class="qt-kind">{{ project.kind | escape }}</p>
-        <h1><bdi>{{ project.name | escape }}</bdi></h1>
+        <h1>
+          <bdi>{{ project.name | escape }}</bdi>
+        </h1>
         <p class="qt-subject">{{ project.subject | escape }}</p>
         <p class="qt-lead">{{ project.summary | escape }}</p>
       </header>
       <figure class="qt-film">
-        <video controls playsinline preload="none" width="960" height="540"
+        <video
+          controls
+          playsinline
+          preload="none"
+          width="960"
+          height="540"
           aria-label="{{ edition.watch | escape }} – {{ project.name | escape }}"
           aria-describedby="qt-video-caption"
-          poster="{{ '/assets/img/quantiteck/' | append: project.slug | append: '.webp' | relative_url }}">
+          poster="{{ '/assets/img/quantiteck/' | append: project.slug | append: '.webp' | relative_url }}"
+        >
           <source src="{{ '/assets/video/quantiteck/' | append: project.slug | append: '.mp4' | relative_url }}" type="video/mp4">
           {% for code in languages %}
-            <track kind="captions" srclang="{{ code }}" label="{{ site.data.quantiteck[code].language_name }}"
-              src="{{ '/assets/video/quantiteck/' | append: project.slug | append: '-' | append: code | append: '.vtt' | relative_url }}"{% if code == page.lang %} default{% endif %}>
+            <track
+              kind="captions"
+              srclang="{{ code }}"
+              label="{{ site.data.quantiteck[code].language_name }}"
+              src="{{ '/assets/video/quantiteck/' | append: project.slug | append: '-' | append: code | append: '.vtt' | relative_url }}"
+              {% if code == page.lang %}
+                default
+              {% endif %}
+            >
           {% endfor %}
           <a href="{{ '/assets/video/quantiteck/' | append: project.slug | append: '.mp4' | relative_url }}">{{ edition.watch | escape }}</a>
         </video>
-        <figcaption id="qt-video-caption"><span class="qt-duration">{{ media.duration }} {{ edition.seconds }}</span> {{ project.video_caption | escape }}</figcaption>
+        <figcaption id="qt-video-caption">
+          <span class="qt-duration">
+            {{- media.duration }}
+            {{ edition.seconds -}}
+          </span>
+          {{ project.video_caption | escape }}
+        </figcaption>
       </figure>
       <div class="qt-story">
         <div class="qt-sections">
           {% for section in project.sections %}
-            <section><h2>{{ section.title | escape }}</h2><p>{{ section.text | escape }}</p></section>
+            <section>
+              <h2>{{ section.title | escape }}</h2>
+              <p>{{ section.text | escape }}</p>
+            </section>
           {% endfor %}
         </div>
         <figure class="qt-detail">
-          <a href="{{ '/assets/img/quantiteck/' | append: media.detail | append: '.webp' | relative_url }}" aria-label="{{ edition.enlarge | escape }} – {{ project.detail_alt | escape }}">
-            <img src="{{ '/assets/img/quantiteck/' | append: media.detail | append: '.webp' | relative_url }}"
-              alt="{{ project.detail_alt | escape }}" width="{{ media.detail_width }}" height="{{ media.detail_height }}" loading="lazy">
+          <a
+            href="{{ '/assets/img/quantiteck/' | append: media.detail | append: '.webp' | relative_url }}"
+            aria-label="{{ edition.enlarge | escape }} – {{ project.detail_alt | escape }}"
+          >
+            <img
+              src="{{ '/assets/img/quantiteck/' | append: media.detail | append: '.webp' | relative_url }}"
+              alt="{{ project.detail_alt | escape }}"
+              width="{{ media.detail_width }}"
+              height="{{ media.detail_height }}"
+              loading="lazy"
+            >
           </a>
           <figcaption>{{ project.detail_caption | escape }}</figcaption>
         </figure>
@@ -62,9 +103,13 @@ layout: default
     </article>
     <nav class="qt-related" aria-label="{{ edition.more | escape }}">
       <h2>{{ edition.more | escape }}</h2>
-      {% for card in edition.projects %}{% unless card.slug == project.slug %}
-        <a href="{{ edition.root | append: card.slug | append: '/' | relative_url }}"><bdi>{{ card.name | escape }}</bdi></a>
-      {% endunless %}{% endfor %}
+      {% for card in edition.projects -%}
+        {%- unless card.slug == project.slug %}
+          <a href="{{ edition.root | append: card.slug | append: '/' | relative_url }}"
+            ><bdi>{{ card.name | escape }}</bdi></a
+          >
+        {% endunless -%}
+      {%- endfor %}
     </nav>
   {% else %}
     <header class="qt-intro">
@@ -76,19 +121,34 @@ layout: default
         {% assign case_url = edition.root | append: card.slug | append: '/' | relative_url %}
         <article class="qt-card{% if forloop.first %} qt-feature{% endif %}">
           <a class="qt-thumb" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">
-            <img src="{{ '/assets/img/quantiteck/' | append: card.slug | append: '.webp' | relative_url }}"
-              alt="{{ card.alt | escape }}" width="960" height="540"{% unless forloop.first %} loading="lazy"{% endunless %}>
+            <img
+              src="{{ '/assets/img/quantiteck/' | append: card.slug | append: '.webp' | relative_url }}"
+              alt="{{ card.alt | escape }}"
+              width="960"
+              height="540"
+              {% unless forloop.first %}
+                loading="lazy"
+              {% endunless %}
+            >
           </a>
           <div class="qt-card-copy">
             <p class="qt-kind">{{ card.kind | escape }}</p>
-            <h2><a href="{{ case_url }}"><bdi>{{ card.name | escape }}</bdi></a></h2>
+            <h2>
+              <a href="{{ case_url }}"
+                ><bdi>{{ card.name | escape }}</bdi></a
+              >
+            </h2>
             <p class="qt-card-subject">{{ card.subject | escape }}</p>
             <p>{{ card.summary | escape }}</p>
-            <a class="qt-read" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">{{ edition.open | escape }}</a>
+            <a class="qt-read" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">
+              {{- edition.open | escape -}}
+            </a>
           </div>
         </article>
       {% endfor %}
     </div>
-    <div class="qt-contact"><a href="mailto:ferdaous.masmoudi@gmail.com">{{ edition.collaborate | escape }}</a></div>
+    <div class="qt-contact">
+      <a href="mailto:ferdaous.masmoudi@gmail.com">{{ edition.collaborate | escape }}</a>
+    </div>
   {% endif %}
 </div>
