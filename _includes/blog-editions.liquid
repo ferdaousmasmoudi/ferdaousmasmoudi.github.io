@@ -1,0 +1,34 @@
+{% case page.lang %}
+  {% when 'ar' %}
+    {% assign nav_label = 'لغة المقال' %}
+  {% when 'fr' %}
+    {% assign nav_label = 'Langue de l’article' %}
+  {% else %}
+    {% assign nav_label = 'Article language' %}
+{% endcase %}
+<nav class="article-languages" aria-label="{{ nav_label }}{% if include.article_title %} · {{ include.article_title | escape }}{% endif %}">
+  {% assign editions = 'en,fr,ar' | split: ',' %}
+  {% for code in editions %}
+    {% case code %}
+      {% when 'en' %}
+        {% assign label = 'English' %}
+        {% assign href = include.root %}
+      {% when 'fr' %}
+        {% assign label = 'Français' %}
+        {% assign href = include.root | append: 'fr/' %}
+      {% when 'ar' %}
+        {% assign label = 'العربية' %}
+        {% assign href = include.root | append: 'ar/' %}
+    {% endcase %}
+    <a
+      href="{{ href | relative_url }}"
+      hreflang="{{ code }}"
+      lang="{{ code }}"
+      {% if code == include.current %}
+        aria-current="page"
+      {% endif %}
+    >
+      {{- label -}}
+    </a>
+  {% endfor %}
+</nav>

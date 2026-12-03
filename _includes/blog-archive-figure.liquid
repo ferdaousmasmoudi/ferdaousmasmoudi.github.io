@@ -1,0 +1,10 @@
+<figure class="article-illustration">
+  <img
+    src="{{ page.thumbnail | relative_url }}"
+    width="{{ page.image_width }}"
+    height="{{ page.image_height }}"
+    alt="{{ page.image_alt | escape }}"
+    decoding="async"
+  >
+  <figcaption>{{ page.image_caption | escape }}</figcaption>
+</figure>

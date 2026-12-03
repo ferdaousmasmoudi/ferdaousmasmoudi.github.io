@@ -922,3 +922,62 @@ main.portfolio {
     animation-duration: 0.01ms !important;
   }
 }
+
+.portfolio .article-languages {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-block: 0.7rem 0.35rem;
+  align-items: center;
+}
+.portfolio .article-languages a {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  padding: 0.3rem 0.7rem;
+  border: var(--card-edge);
+  border-radius: 8px;
+  color: var(--blue);
+  background: var(--surface);
+  font-size: 0.9rem;
+}
+.portfolio .article-languages a[aria-current="page"] {
+  color: var(--on-blue);
+  background: var(--blue);
+}
+.portfolio .article-illustration {
+  margin: 1.6rem 0;
+  max-width: 50rem;
+}
+.portfolio .article-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+.portfolio .article-illustration figcaption {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  text-align: start;
+}
+.portfolio .archive-note[dir="rtl"] {
+  text-align: start;
+}
+.portfolio .archive-note[dir="rtl"] :is(h1, h2, h3) {
+  letter-spacing: normal;
+  line-height: 1.35;
+}
+.portfolio .archive-note[dir="rtl"] .post-content {
+  line-height: 1.9;
+}
+
+.portfolio .post-list img.archive-thumbnail {
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  object-fit: contain !important;
+  background: var(--surface-tint);
+  border: var(--card-edge);
+  border-radius: 10px;
+}

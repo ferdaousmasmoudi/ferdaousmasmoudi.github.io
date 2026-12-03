@@ -110,6 +110,7 @@ pagination:
         </h3>
 
         <p>{{ post.description }}</p>
+        {% if post.edition_root %}{% include blog-editions.liquid root=post.edition_root article_title=post.title %}{% endif %}
 
         <p class="post-meta">
           {{ read_time }} min read &nbsp; &middot; &nbsp;
@@ -152,7 +153,7 @@ pagination:
         {% if post.thumbnail %}
             </div>
             <div class="col-sm-4">
-              <img class="card-img" src="{{ post.thumbnail | relative_url }}" alt="{{ post.title }}">
+              <img class="card-img{% if post.edition_root %} archive-thumbnail{% endif %}" src="{{ post.thumbnail | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}">
             </div>
           </div>
         {% endif %}

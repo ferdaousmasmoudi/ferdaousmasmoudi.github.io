@@ -191,3 +191,10 @@
 
 {% if page.layout == 'quantiteck' %}{% include quantiteck-head.liquid %}{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/components/portfolio.css' | relative_url | bust_file_cache }}">
+
+{% if page.edition_root %}
+  <link rel="alternate" hreflang="en" href="{{ page.edition_root | absolute_url }}">
+  <link rel="alternate" hreflang="fr" href="{{ page.edition_root | append: 'fr/' | absolute_url }}">
+  <link rel="alternate" hreflang="ar" href="{{ page.edition_root | append: 'ar/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.edition_root | absolute_url }}">
+{% endif %}
