@@ -1,0 +1,114 @@
+language_label: Teaching page language
+kicker: Higher Education Teaching Experience
+title: Teaching in Engineering, Mechatronics, and Applied Sciences
+intro: My teaching approach combines rigorous theoretical foundations with hands-on practice, laboratory supervision, and real-world engineering applications. I aim to help students build analytical reasoning, technical autonomy, and problem-solving skills through project-based learning and multidisciplinary experimentation.
+jump_label: Teaching institutions
+enetcom:
+  name: ENET’Com Sfax
+  label: Industrial computing department
+  intro: I teach automatic control and data acquisition at the National School of Electronics and Telecommunications of Sfax. I also supervise first-year control projects.
+  courses:
+    - title: Automatic control
+      level: First year · GEC
+      body: An RC circuit provides a first model of how a voltage changes after a step input. An RLC circuit introduces damping and overshoot. In MATLAB, students relate the shape of a response to its transfer function and compare time-domain and frequency-domain plots.
+      alt: A normalized RC step response rises smoothly, while an underdamped RLC response overshoots and oscillates.
+      caption: Illustrative step responses for a first-order RC circuit and an underdamped second-order RLC circuit.
+    - title: Data acquisition and control
+      level: Second year · Industrial Computing Engineering
+      body: How much does the output voltage change when a digital code increases by one? The 8-bit digital-to-analog conversion lab explores this question on a DIDALAB trainer, comparing weighted resistors with an R–2R ladder and relating the code to the output range and resolution.
+      alt: The eight digital inputs of the R–2R ladder connect to a network of resistors of two values.
+      caption: R–2R resistor ladder from the ENET’Com digital-to-analog conversion lab handout.
+  projects:
+    title: Supervising control mini-projects
+    level: First year · Industrial Computing Engineering
+    body: The teams start with a measurable requirement, build a model in Simulink and test a control law. A water tank, a greenhouse and a miniature agricultural dryer offer different ways to study the same question. How well does the controller hold a setpoint when the process is disturbed?
+    alt: A water tank, pump and level sensor linked to a controller in the mini-project diagram.
+    caption: Concept drawing from the water-level control brief in my ENET’Com project catalogue.
+    read: Read the water-tank project brief
+iit:
+  name: IIT Sfax
+  label: International Institute of Technology
+  intro: I teach introductory mechatronics through the FreshTech labs. In the mechanical engineering programme, I teach mechatronic prototyping with IIT ROVER X4 and lead an industrial workshop.
+  fresh:
+    title: FreshTech · Five mechatronics labs
+    level: First year · Mechatronics degree
+    body: Four fictional cold rooms provide the starting point. Across five labs, students move from typing readings into Python to collecting measurements from a physical sensor.
+    steps:
+      - ["Working with temperatures", "Enter readings for four rooms in Python, calculate summary values and plot the differences."]
+      - ["Temperature alerts", "Use conditions to classify a reading as normal, near a limit or in alert."]
+      - ["Simulating four sensors", "Update four virtual temperature readings over time and display them with Matplotlib."]
+      - ["Reading a DHT11", "Read room temperature from an Arduino over USB and save timestamped readings to a CSV file."]
+      - [
+          "Following a remote sensor",
+          "Follow a DHT11 attached to a Raspberry Pi by reading its CSV log over SSH and plotting a rolling window in Python.",
+        ]
+    data_label: View the simulated readings (°C)
+    time_label: Time (min)
+    video_label: Animation of five simulated temperatures per room in FreshTech lab 03
+    caption: Five simulated readings for each of four virtual cold rooms, from minute 0 to minute 4. The data come from the TP03 simulator.
+    read: Read the DHT11 lab article
+  rover:
+    title: Mechatronic prototyping · IIT ROVER X4
+    level: Third year · Mechanical engineering
+    body: I use a four-wheel-drive rover to connect mechanical sizing to assembly decisions. Students study wheelbase and track width, how the geared motors attach to the chassis, and where the battery and electronics fit. The assembled and exploded CAD views help examine those choices before fabrication.
+    alt: Assembled CAD model of the four-wheel teaching rover with its chassis, motors and upper cover.
+    exploded: Exploded CAD view separating the wheels, chassis plates, outer panels and electronics.
+    caption: Assembly and exploded CAD views from revision R06 of the IIT ROVER X4 prototyping dossier.
+    read: Explore the rover design
+  workshop:
+    title: Industrial workshop · InspireTech
+    level: Third year · Mechanical engineering
+    body: As part of the Workshop module at IIT, I visited InspireTech in Sousse. The company works in rapid prototyping, printed circuit boards and electronics integration.
+    link: InspireTech company profile
+legacy:
+  philosophy: Teaching Philosophy
+  pillars:
+    - - Theory + Practice
+      - Connecting scientific concepts to real engineering systems, instrumentation, and implementation constraints.
+    - - Learning by Doing
+      - Using labs, simulations, and guided experimentation to transform abstract knowledge into operational competence.
+    - - Multidisciplinary Thinking
+      - Encouraging students to link electronics, software, control, sensing, and system integration.
+  courses: Courses Taught
+  description: Delivered lectures and practical lab sessions in engineering and applied sciences.
+  positions:
+    - school: FSS
+      name: Faculty of Sciences of Sfax
+      course: Computer-Based Instrumentation
+      items:
+        - Data acquisition systems using sensors and measurement interfaces
+        - Signal acquisition, monitoring, and real-time instrumentation principles
+        - Use of computer tools for engineering measurement and analysis
+        - Practical lab sessions focused on instrumentation workflows
+    - school: ISGI
+      name: Higher Institute of Industrial Management
+      course: Open-Source Software Development
+      items:
+        - Open-source development principles and collaborative workflows
+        - Software structuring for technical and engineering applications
+        - Programming practices for applied problem solving
+        - Practical sessions focused on implementation and tool usage
+    - school: ISGI
+      name: Higher Institute of Industrial Management
+      course: Maintenance of Mechatronic Systems
+      items:
+        - Diagnosis and troubleshooting of integrated electromechanical systems
+        - Maintenance logic across electronics, mechanics, and control subsystems
+        - Preventive and corrective maintenance approaches
+        - Application-oriented lab work based on realistic technical cases
+    - school: IPSAS
+      name: Private Institute of Applied Sciences
+      course: Mechatronics
+      items:
+        - Introduction to mechatronic system design and integration
+        - Sensors, actuators, and embedded control fundamentals
+        - Interfacing between hardware and software components
+        - Applied lab sessions around automated and intelligent systems
+  strengths: Pedagogical Strengths
+  skills:
+    - Project-Based Learning
+    - Hands-on Laboratory Supervision
+    - Applied Engineering Orientation
+    - Multidisciplinary Teaching
+    - Simulation + Practical Implementation
+    - Student Technical Autonomy

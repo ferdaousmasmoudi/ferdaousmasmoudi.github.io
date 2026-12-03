@@ -6,7 +6,10 @@
   {% else %}
     {% assign nav_label = 'Article language' %}
 {% endcase %}
-<nav class="article-languages" aria-label="{{ nav_label }}{% if include.article_title %} · {{ include.article_title | escape }}{% endif %}">
+<nav
+  class="article-languages"
+  aria-label="{{ include.nav_label | default: nav_label | escape }}{% if include.article_title %} · {{ include.article_title | escape }}{% endif %}"
+>
   {% assign editions = 'en,fr,ar' | split: ',' %}
   {% for code in editions %}
     {% case code %}

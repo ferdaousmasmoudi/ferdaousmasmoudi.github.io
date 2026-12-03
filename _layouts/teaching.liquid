@@ -1,0 +1,238 @@
+---
+layout: page
+---
+{% assign t = site.data.teaching[page.lang] %}
+{% assign readings = site.data.teaching.freshtech_readings %}
+{% assign edition = '' %}
+{% unless page.lang == 'en' %}{% assign edition = page.lang | append: '/' %}{% endunless %}
+{% assign media = '/assets/img/teaching/' %}
+<div class="teaching-page" lang="{{ page.lang }}" dir="{% if page.lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+  <header class="teaching-hero page-banner">
+    <p class="teaching-kicker">{{ t.kicker }}</p>
+    <h1 class="teaching-title">{{ t.title }}</h1>
+    <p class="teaching-intro">{{ t.intro }}</p>
+    <div class="teaching-navs">
+      <nav class="teaching-jump" aria-label="{{ t.jump_label }}">
+        <a href="#enetcom"><bdi>ENET’Com</bdi></a>
+        <a href="#iit"><bdi>IIT</bdi></a>
+      </nav>
+      {% include blog-editions.liquid root=page.edition_root current=page.lang nav_label=t.language_label %}
+    </div>
+  </header>
+
+  <section id="enetcom" class="teaching-section teaching-current" aria-labelledby="enetcom-title">
+    <div class="teaching-section-head">
+      <h2 id="enetcom-title">{{ t.enetcom.name }}</h2>
+      <p>{{ t.enetcom.intro }}</p>
+      <a href="https://enetcom.rnu.tn/fr/enetcom/departement/informatique-industrielle">{{ t.enetcom.label }}</a>
+    </div>
+    <div class="teaching-grid">
+      {% for course in t.enetcom.courses %}
+        <article class="teaching-card course-card" id="{% if forloop.first %}automatique{% else %}acquisition{% endif %}">
+          <p class="course-level">{{ course.level }}</p>
+          <h3>{{ course.title }}</h3>
+          <p>{{ course.body }}</p>
+          <figure class="course-figure course-technical">
+            {% if forloop.first %}
+              <img
+                src="{{ media | append: 'control-response.webp' | relative_url }}"
+                width="1008"
+                height="602"
+                alt="{{ course.alt | escape }}"
+                decoding="async"
+                loading="lazy"
+              >
+            {% else %}
+              <img
+                src="{{ media | append: 'r2r-ladder.webp' | relative_url }}"
+                width="627"
+                height="672"
+                alt="{{ course.alt | escape }}"
+                decoding="async"
+                loading="lazy"
+              >
+            {% endif %}
+            <figcaption>{{ course.caption }}</figcaption>
+          </figure>
+        </article>
+      {% endfor %}
+      <article class="teaching-card course-card course-wide course-split" id="mini-projets">
+        <div>
+          <p class="course-level">{{ t.enetcom.projects.level }}</p>
+          <h3>{{ t.enetcom.projects.title }}</h3>
+          <p>{{ t.enetcom.projects.body }}</p>
+          <a class="course-link" href="{{ '/blog/2026/water-tank-control-project/' | append: edition | relative_url }}">
+            {{- t.enetcom.projects.read -}}
+          </a>
+        </div>
+        <figure class="course-figure">
+          <img
+            src="{{ media | append: 'tank-control.webp' | relative_url }}"
+            width="1200"
+            height="441"
+            alt="{{ t.enetcom.projects.alt | escape }}"
+            decoding="async"
+            loading="lazy"
+          >
+          <figcaption>{{ t.enetcom.projects.caption }}</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section id="iit" class="teaching-section teaching-current" aria-labelledby="iit-title">
+    <div class="teaching-section-head">
+      <h2 id="iit-title">{{ t.iit.name }}</h2>
+      <p>{{ t.iit.intro }}</p>
+      <a href="https://iit.tn/">{{ t.iit.label }}</a>
+    </div>
+    <div class="teaching-grid">
+      <article id="freshtech" class="teaching-card course-card course-wide">
+        <p class="course-level">{{ t.iit.fresh.level }}</p>
+        <h3>{{ t.iit.fresh.title }}</h3>
+        <p>{{ t.iit.fresh.body }}</p>
+        <div class="course-split course-lab">
+          <ol class="freshtech-list">
+            {% for step in t.iit.fresh.steps %}
+              <li>
+                <bdi class="tp-number" dir="ltr">TP 0{{ forloop.index }}</bdi>
+                <div>
+                  <strong>{{ step[0] }}</strong>
+                  <p>{{ step[1] }}</p>
+                </div>
+              </li>
+            {% endfor %}
+          </ol>
+          <div>
+            <figure class="course-figure">
+              <video
+                controls
+                playsinline
+                preload="none"
+                width="1008"
+                height="602"
+                poster="{{ media | append: 'freshtech-tp03.webp' | relative_url }}"
+                aria-label="{{ t.iit.fresh.video_label | escape }}"
+                aria-describedby="freshtech-caption"
+              >
+                <source src="{{ '/assets/video/teaching/freshtech-tp03.mp4' | relative_url }}" type="video/mp4">
+                <a href="{{ '/assets/video/teaching/freshtech-tp03.mp4' | relative_url }}">{{ t.iit.fresh.video_label }}</a>
+              </video>
+              <figcaption id="freshtech-caption">{{ t.iit.fresh.caption }}</figcaption>
+            </figure>
+            <details class="freshtech-readings">
+              <summary>{{ t.iit.fresh.data_label }}</summary>
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">{{ t.iit.fresh.time_label }}</th>
+                    {% for room in readings.rooms %}
+                      <th scope="col">
+                        <bdi>{{ room }}</bdi>
+                      </th>
+                    {% endfor %}
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for sample in readings.samples %}
+                    <tr>
+                      {% for value in sample -%}
+                        {%- if forloop.first %}
+                          <th scope="row">{{ value }}</th>
+                        {% else %}
+                          <td>{{ value }}</td>
+                        {% endif -%}
+                      {%- endfor %}
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </details>
+          </div>
+        </div>
+        <a class="course-link" href="{{ '/blog/2026/dht11-temperature-log/' | append: edition | relative_url }}">{{ t.iit.fresh.read }}</a>
+      </article>
+      <article id="rover-x4" class="teaching-card course-card course-wide course-split">
+        <div>
+          <p class="course-level">{{ t.iit.rover.level }}</p>
+          <h3>{{ t.iit.rover.title }}</h3>
+          <p>{{ t.iit.rover.body }}</p>
+          <a class="course-link" href="{{ '/blog/2026/iit-rover-x4-design/' | append: edition | relative_url }}">{{ t.iit.rover.read }}</a>
+        </div>
+        <figure class="course-figure">
+          <div class="rover-views">
+            <img
+              src="{{ media | append: 'rover-assembly.webp' | relative_url }}"
+              width="870"
+              height="618"
+              alt="{{ t.iit.rover.alt | escape }}"
+              decoding="async"
+              loading="lazy"
+            >
+            <img
+              src="{{ media | append: 'rover-exploded.webp' | relative_url }}"
+              width="688"
+              height="753"
+              alt="{{ t.iit.rover.exploded | escape }}"
+              decoding="async"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>{{ t.iit.rover.caption }}</figcaption>
+        </figure>
+      </article>
+      <article id="workshop" class="teaching-card course-card course-wide workshop-note">
+        <p class="course-level">{{ t.iit.workshop.level }}</p>
+        <h3>{{ t.iit.workshop.title }}</h3>
+        <p>{{ t.iit.workshop.body }}</p>
+        <a class="course-link" href="https://www.linkedin.com/company/inspiretech-inc/">{{ t.iit.workshop.link }}</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="teaching-philosophy teaching-panel">
+    <h2>{{ t.legacy.philosophy }}</h2>
+    <div class="teaching-pillars">
+      {% for pillar in t.legacy.pillars %}
+        <div class="teaching-pillar">
+          <h3>{{ pillar[0] }}</h3>
+          <p>{{ pillar[1] }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="teaching-section">
+    <div class="teaching-section-head">
+      <h2>{{ t.legacy.courses }}</h2>
+      <p>{{ t.legacy.description }}</p>
+    </div>
+    <div class="teaching-grid">
+      {% for position in t.legacy.positions %}
+        <article class="teaching-card">
+          <div class="teaching-card-top">
+            <span class="teaching-badge"
+              ><bdi>{{ position.school }}</bdi></span
+            >
+            <h3>{{ position.name }}</h3>
+            <p class="teaching-course">{{ position.course }}</p>
+          </div>
+          <div class="teaching-card-body">
+            <ul>
+              {% for item in position.items %}
+                <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="teaching-strengths teaching-panel">
+    <h2>{{ t.legacy.strengths }}</h2>
+    <div class="teaching-strength-list">
+      {% for skill in t.legacy.skills -%}
+        <span>{{ skill }}</span>
+      {%- endfor %}
+    </div>
+  </section>
+</div>

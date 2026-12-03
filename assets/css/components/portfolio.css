@@ -981,3 +981,180 @@ main.portfolio {
   border: var(--card-edge);
   border-radius: 10px;
 }
+
+.portfolio .teaching-page {
+  text-align: start;
+}
+.portfolio .teaching-page :is(section[id], article[id]) {
+  scroll-margin-block-start: 6rem;
+}
+.portfolio .teaching-navs,
+.portfolio .teaching-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.portfolio .teaching-navs {
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-block-start: 1.25rem;
+}
+.portfolio .teaching-navs .article-languages {
+  margin: 0;
+}
+.portfolio .teaching-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0.35rem 0.9rem;
+  border: var(--card-edge);
+  border-radius: 8px;
+  font-weight: 650;
+  color: var(--blue);
+  background: var(--surface);
+}
+.portfolio .teaching-current .teaching-section-head p {
+  max-width: 74ch;
+  margin-block-end: 0.25rem;
+}
+.portfolio .teaching-current .course-card {
+  padding: var(--pad);
+  min-width: 0;
+}
+.portfolio .course-card > p,
+.portfolio .course-split > div > p {
+  max-width: 82ch;
+  margin: 0 0 0.65rem;
+}
+.portfolio .teaching-current .course-level {
+  color: var(--blue);
+  font-size: 0.85rem;
+  font-weight: 650;
+  margin: 0 0 0.45rem;
+}
+.portfolio .course-figure {
+  margin: 1rem 0 0;
+  min-width: 0;
+}
+.portfolio .course-figure :is(img, video) {
+  width: 100%;
+  display: block;
+  height: auto;
+  border: var(--card-edge);
+  border-radius: 10px;
+  background: #f8fafc;
+}
+.portfolio .course-technical img {
+  height: clamp(11rem, 19vw, 16rem);
+  object-fit: contain;
+}
+.portfolio #acquisition .course-technical img {
+  background: white;
+}
+.portfolio .course-figure figcaption {
+  margin-block-start: 0.45rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.portfolio .course-wide {
+  grid-column: 1 / -1;
+}
+.portfolio .course-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--gap);
+}
+.portfolio .course-split .course-figure {
+  margin: 0;
+}
+.portfolio .course-lab {
+  align-items: start;
+  margin-block: 1.3rem 0.8rem;
+}
+.portfolio .freshtech-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.portfolio .freshtech-list li {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  align-items: baseline;
+  gap: 0.7rem;
+  padding-block: 0.55rem;
+  border-block-start: var(--card-edge);
+}
+.portfolio .freshtech-list li:first-child {
+  border: 0;
+  padding-block-start: 0;
+}
+.portfolio .tp-number {
+  padding: 0.12rem 0.36rem;
+  border-radius: 5px;
+  color: var(--blue);
+  background: var(--surface-tint);
+  font-size: 0.76rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.portfolio .freshtech-list strong {
+  color: var(--ink);
+}
+.portfolio .freshtech-list p {
+  margin: 0.1rem 0 0;
+}
+.portfolio .freshtech-readings {
+  margin-block-start: 0.8rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.portfolio .freshtech-readings summary,
+.portfolio .course-link {
+  color: var(--blue);
+  font-weight: 600;
+}
+.portfolio .freshtech-readings table {
+  width: 100%;
+  margin: 0.5rem 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.portfolio .freshtech-readings :is(td, th) {
+  border-block-end: var(--card-edge);
+  text-align: center;
+  padding: 0.3rem 0.1rem;
+}
+.portfolio .rover-views {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 0.35rem;
+}
+.portfolio .rover-views img {
+  object-fit: contain;
+}
+.portfolio .workshop-note {
+  border-inline-start: 4px solid var(--mint);
+}
+.portfolio .teaching-page[dir="rtl"] :is(h1, h2, h3, .teaching-kicker) {
+  letter-spacing: normal;
+  line-height: 1.45;
+}
+.portfolio .teaching-page[dir="rtl"] :is(p, figcaption) {
+  line-height: 1.8;
+}
+.portfolio .teaching-page[dir="rtl"] .teaching-card-body ul {
+  padding: 0;
+  padding-inline-start: 1.3rem;
+}
+@media (max-width: 720px) {
+  .portfolio .course-split {
+    grid-template-columns: 1fr;
+  }
+}
+.portfolio .rover-detail img {
+  max-width: 31rem;
+}

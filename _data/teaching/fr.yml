@@ -1,0 +1,114 @@
+language_label: Langue de la page enseignement
+kicker: Enseignement supérieur
+title: Enseigner l’ingénierie, la mécatronique et les sciences appliquées
+intro: J’associe les fondements théoriques aux travaux pratiques, à l’encadrement en laboratoire et aux applications industrielles. Les projets et les expériences croisent plusieurs disciplines pour aider les étudiants à raisonner, à résoudre un problème et à gagner en autonomie.
+jump_label: Établissements d’enseignement
+enetcom:
+  name: ENET’Com Sfax
+  label: Département d’informatique industrielle
+  intro: À l’École nationale d’électronique et des télécommunications de Sfax, j’enseigne l’automatique et la chaîne d’acquisition et de commande. J’y encadre aussi des mini-projets d’automatique en première année.
+  courses:
+    - title: Automatique
+      level: 1ʳᵉ année · GEC
+      body: Le circuit RC permet d’étudier l’évolution d’une tension après un échelon. Avec le circuit RLC apparaissent la question de l’amortissement et celle du dépassement. Sous MATLAB, les étudiants relient l’allure des courbes aux fonctions de transfert et comparent les réponses temporelles et fréquentielles.
+      alt: La réponse normalisée du circuit RC monte progressivement. Celle du RLC sous-amorti dépasse sa valeur finale et oscille.
+      caption: Exemple de réponses à un échelon pour un circuit RC du premier ordre et un circuit RLC du second ordre sous-amorti.
+    - title: Chaîne d’acquisition et de commande
+      level: 2ᵉ année · Génie en informatique industrielle
+      body: De combien varie la tension de sortie lorsque le code numérique augmente d’une unité ? Le TP de conversion numérique-analogique sur maquette DIDALAB aborde cette question avec un convertisseur 8 bits. Les étudiants comparent les résistances pondérées au réseau R–2R et relient le code à la plage de sortie et au pas de conversion.
+      alt: Les huit entrées numériques d’un réseau R–2R sont reliées à des résistances de deux valeurs.
+      caption: Réseau de résistances R–2R extrait du fascicule de conversion numérique-analogique de l’ENET’Com.
+  projects:
+    title: Encadrement de mini-projets d’automatique
+    level: 1ʳᵉ année · Génie en informatique industrielle
+    body: Les équipes partent d’une exigence mesurable, construisent un modèle sous Simulink et mettent une loi de commande à l’épreuve. Une cuve, une mini-serre ou un séchoir agricole miniature amènent à poser la même question. Comment maintenir la consigne quand le procédé subit une perturbation ?
+    alt: Schéma de la cuve avec sa pompe, son capteur de niveau et sa commande.
+    caption: Vue de principe de la régulation de niveau, extraite de mon catalogue de mini-projets à l’ENET’Com.
+    read: Lire le cas de la régulation de niveau
+iit:
+  name: IIT Sfax
+  label: Institut international de technologie
+  intro: J’enseigne la mécatronique en première année à travers les TP FreshTech. En cycle ingénieur de génie mécanique, j’enseigne le prototypage mécatronique avec le rover IIT ROVER X4 ainsi que le module Workshop.
+  fresh:
+    title: FreshTech · Cinq TP de mécatronique
+    level: 1ʳᵉ année · Licence en mécatronique
+    body: Quatre chambres froides fictives servent de fil conducteur. En cinq TP, les étudiants passent de températures saisies dans Python aux mesures d’un capteur physique.
+    steps:
+      - ["Traiter des températures", "Saisir les relevés de quatre chambres dans Python, calculer des indicateurs et représenter les écarts."]
+      - ["Déclencher une alerte", "Écrire des conditions pour distinguer un état normal, un état de vigilance et une alerte."]
+      - ["Simuler quatre capteurs", "Actualiser les valeurs de quatre capteurs virtuels au fil du temps et les tracer avec Matplotlib."]
+      - ["Lire un DHT11", "Relever la température ambiante via un Arduino relié en USB et enregistrer les mesures horodatées dans un fichier CSV."]
+      - [
+          "Suivre un capteur à distance",
+          "Lire par SSH le journal CSV d’un DHT11 raccordé à un Raspberry Pi et tracer dans Python les dernières mesures.",
+        ]
+    data_label: Consulter les valeurs simulées (°C)
+    time_label: Temps (min)
+    video_label: Animation des cinq températures simulées par chambre dans le TP03 de FreshTech
+    caption: Quatre chambres froides virtuelles et cinq instants simulés, de la minute 0 à la minute 4. Les données proviennent du simulateur du TP03.
+    read: Lire l’article sur le TP du DHT11
+  rover:
+    title: Prototypage mécatronique · IIT ROVER X4
+    level: 3ᵉ année · Cycle ingénieur en génie mécanique
+    body: Ce rover à quatre roues motrices relie le dimensionnement mécanique aux choix de montage. Les étudiants étudient l’empattement, la voie, les fixations des motoréducteurs et la place de la batterie et de l’électronique. Les vues assemblée et éclatée permettent d’examiner ces choix avant la fabrication.
+    alt: Modèle CAO assemblé du rover pédagogique à quatre roues, avec son châssis, ses moteurs et son capot.
+    exploded: Vue éclatée du rover séparant les roues, les platines du châssis, la carrosserie et l’électronique.
+    caption: Vues CAO assemblée et éclatée extraites de la révision R06 du dossier de prototypage IIT ROVER X4.
+    read: Découvrir la conception du rover
+  workshop:
+    title: Workshop industriel · InspireTech
+    level: 3ᵉ année · Cycle ingénieur en génie mécanique
+    body: Dans le cadre du module Workshop à l’IIT, j’ai effectué une visite industrielle chez InspireTech, à Sousse. L’entreprise travaille dans le prototypage rapide, les circuits imprimés et l’intégration électronique.
+    link: Présentation d’InspireTech
+legacy:
+  philosophy: Approche pédagogique
+  pillars:
+    - - Relier théorie et pratique
+      - Mettre les concepts scientifiques en regard de systèmes réels, des instruments de mesure et des contraintes de réalisation.
+    - - Apprendre par la pratique
+      - S’appuyer sur les TP, les simulations et l’expérimentation guidée pour passer d’une notion à son application.
+    - - Raisonner entre disciplines
+      - Faire le lien entre électronique, logiciel, automatique, capteurs et intégration des systèmes.
+  courses: Autres enseignements
+  description: Cours et travaux pratiques en ingénierie et en sciences appliquées.
+  positions:
+    - school: FSS
+      name: Faculté des sciences de Sfax
+      course: Instrumentation assistée par ordinateur
+      items:
+        - Systèmes d’acquisition avec capteurs et interfaces de mesure
+        - Acquisition de signaux, suivi et instrumentation en temps réel
+        - Outils informatiques pour la mesure et l’analyse en ingénierie
+        - Travaux pratiques sur les étapes d’une chaîne d’instrumentation
+    - school: ISGI
+      name: Institut supérieur de gestion industrielle
+      course: Développement de logiciels libres
+      items:
+        - Principes du logiciel libre et travail collaboratif
+        - Organisation d’un logiciel pour des applications techniques
+        - Programmation appliquée à la résolution de problèmes
+        - Travaux pratiques de mise en œuvre et de prise en main des outils
+    - school: ISGI
+      name: Institut supérieur de gestion industrielle
+      course: Maintenance des systèmes mécatroniques
+      items:
+        - Diagnostic de systèmes électromécaniques intégrés et recherche de pannes
+        - Maintenance des sous-systèmes électroniques, mécaniques et de commande
+        - Maintenance préventive et corrective
+        - Travaux pratiques à partir de cas techniques concrets
+    - school: IPSAS
+      name: Institut privé des sciences appliquées
+      course: Mécatronique
+      items:
+        - Introduction à la conception et à l’intégration mécatroniques
+        - Capteurs, actionneurs et bases de la commande embarquée
+        - Interfaces entre composants matériels et logiciels
+        - Travaux pratiques sur des systèmes automatisés et intelligents
+  strengths: Pratiques pédagogiques
+  skills:
+    - Apprentissage par projet
+    - Encadrement en laboratoire
+    - Applications en ingénierie
+    - Enseignement pluridisciplinaire
+    - Simulation et mise en œuvre
+    - Autonomie technique des étudiants
