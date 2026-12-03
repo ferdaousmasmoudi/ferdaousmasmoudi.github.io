@@ -520,7 +520,7 @@ main.portfolio {
   font-size: 1rem;
   line-height: 1.65;
 }
-.portfolio :is(.core-contrib .cc-grid, .welcome-grid, .profile-list-grid, .teaching-grid, .qt-grid, .qt-service-list) {
+.portfolio :is(.core-contrib .cc-grid, .welcome-grid, .profile-list-grid, .directory-links, .teaching-grid, .qt-grid, .qt-service-list) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--gap);
@@ -592,6 +592,11 @@ main.portfolio {
 }
 .portfolio .welcome-card p {
   margin-bottom: 0;
+}
+.portfolio .directory-links a {
+  color: var(--blue);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
 }
 .portfolio .profile-list-grid > section {
   padding: var(--pad);
@@ -774,7 +779,7 @@ main.portfolio {
 .portfolio .thesis-wrap .spread {
   background: var(--surface);
 }
-.portfolio .qt-portfolio {
+.portfolio .qt-portfolio[lang] {
   --qt-ink: var(--ink);
   --qt-muted: var(--muted);
   --qt-rule: var(--line);
@@ -882,7 +887,7 @@ main.portfolio {
     --banner-radius: 18px;
     --radius: 14px;
   }
-  .portfolio :is(.core-contrib .cc-grid, .welcome-grid, .profile-list-grid, .teaching-grid) {
+  .portfolio :is(.core-contrib .cc-grid, .welcome-grid, .profile-list-grid, .directory-links, .teaching-grid) {
     grid-template-columns: 1fr;
   }
   .portfolio .home-tags .tag-line {
