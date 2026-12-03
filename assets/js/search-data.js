@@ -51,7 +51,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-how-could-a-marine-sensor-power-its-next-reading",
+        },{id: "post-can-a-water-tank-hold-its-level-when-the-outlet-flow-changes",
+        
+          title: "Can a water tank hold its level when the outlet flow changes?",
+        
+        description: "An ENET’Com mini-project turns a tank, a pump and a level sensor into a first control problem in Simulink.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/water-tank-control-project/";
+          
+        },
+      },{id: "post-reading-the-iit-rover-x4-from-its-wheels-up",
+        
+          title: "Reading the IIT ROVER X4 from its wheels up",
+        
+        description: "Two CAD views from my mechatronic prototyping course at IIT Sfax show how the drive, frame and electronics fit together.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/iit-rover-x4-design/";
+          
+        },
+      },{id: "post-how-could-a-marine-sensor-power-its-next-reading",
         
           title: "How could a marine sensor power its next reading?",
         
