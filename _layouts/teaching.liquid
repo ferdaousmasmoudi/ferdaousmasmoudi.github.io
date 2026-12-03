@@ -139,11 +139,20 @@ layout: page
           <figcaption>{{ t.iit.rover.caption }}</figcaption>
         </figure>
       </article>
-      <article id="workshop" class="teaching-card course-card course-wide workshop-note">
-        <p class="course-level">{{ t.iit.workshop.level }}</p>
-        <h3>{{ t.iit.workshop.title }}</h3>
-        <p>{{ t.iit.workshop.body }}</p>
-        <a class="course-link" href="https://www.linkedin.com/company/inspiretech-inc/">{{ t.iit.workshop.link }}</a>
+      <article id="workshop" class="teaching-card course-card course-wide course-split workshop-note">
+        <div>
+          <p class="course-level">{{ t.iit.workshop.level }}</p>
+          <h3>{{ t.iit.workshop.title }}</h3>
+          <p>{{ t.iit.workshop.body }}</p>
+          <a class="course-link" href="https://www.linkedin.com/company/inspiretech-inc/">{{ t.iit.workshop.link }}</a>
+        </div>
+        <figure class="course-figure">
+          {% assign visit_photo = '/assets/img/workshops/inspiretech-iit.webp' | relative_url %}
+          <a href="{{ visit_photo }}">
+            <img src="{{ visit_photo }}" width="1536" height="1152" alt="{{ t.iit.workshop.photo_alt | escape }}" loading="lazy" decoding="async">
+          </a>
+          <figcaption>{{ t.iit.workshop.photo_caption }}</figcaption>
+        </figure>
       </article>
     </div>
   </section>

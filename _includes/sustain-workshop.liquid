@@ -1,0 +1,18 @@
+{% assign workshop = site.data.sustain_workshop %}
+{% assign edition = workshop[page.lang] %}
+<section id="sustain-workshop" class="event-gallery" aria-labelledby="sustain-workshop-title">
+  <h2 id="sustain-workshop-title">{{ edition.title }}</h2>
+  <p>{{ edition.intro }}</p>
+  <div class="event-photos">
+    {% for photo in workshop.photos %}
+      {% assign words = photo[page.lang] %}
+      {% assign src = '/assets/img/workshops/' | append: photo.file | append: '.webp' | relative_url %}
+      <figure>
+        <a href="{{ src }}">
+          <img src="{{ src }}" width="1536" height="{{ photo.height }}" alt="{{ words.alt | escape }}" loading="lazy" decoding="async">
+        </a>
+        <figcaption>{{ words.caption }}</figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+</section>

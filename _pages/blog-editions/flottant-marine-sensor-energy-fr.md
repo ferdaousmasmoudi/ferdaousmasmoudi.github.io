@@ -30,7 +30,10 @@ Prenons une impulsion délivrée par le câble piézoélectrique. Sa tension de 
 
 Cette comparaison fournit un critère de conception concret. Modifier la cadence des transmissions change le bilan que l’instrument doit atteindre. Le projet étudie comment les différentes sources peuvent y contribuer.
 
+{% include sustain-workshop.liquid %}
+
 ## Sources
 
 - [FLOTTANT dans le programme Interreg Italie–Tunisie](https://italietunisie.eu/fr/flottant)
 - [Présentation des quatre technologies par INFO/RAC](https://www.info-rac.org/communication/news/the-flottant-project-for-the-development-of-renewable-energy-in-the-mediterranean/)
+- [Programme officiel de l’atelier SUSTAIN (PDF)](https://www.tu-chemnitz.de/etit/messtech/SUSTAIN/images/Workshop-25-26Nov2026-Program.pdf)

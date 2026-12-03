@@ -35,7 +35,10 @@ Consider a pulse from the piezoelectric cable. Its peak voltage tells us somethi
 
 This gives the prototype a concrete design target. Each time we change how often a sensor transmits, we change the energy budget it must meet. FLOTTANT is investigating how several sources could contribute to that budget.
 
+{% include sustain-workshop.liquid %}
+
 ## Sources
 
 - [FLOTTANT in the Interreg Italy–Tunisia programme](https://italietunisie.eu/fr/flottant)
 - [INFO/RAC overview of the four technologies](https://www.info-rac.org/communication/news/the-flottant-project-for-the-development-of-renewable-energy-in-the-mediterranean/)
+- [Official SUSTAIN workshop programme (PDF)](https://www.tu-chemnitz.de/etit/messtech/SUSTAIN/images/Workshop-25-26Nov2026-Program.pdf)

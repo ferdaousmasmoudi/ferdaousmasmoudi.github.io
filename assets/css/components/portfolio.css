@@ -1109,3 +1109,38 @@ main.portfolio {
 .portfolio .rover-detail img {
   max-width: 31rem;
 }
+
+.portfolio .event-gallery {
+  margin-block: var(--section-space);
+  scroll-margin-block-start: 6rem;
+}
+.portfolio .event-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+}
+.portfolio .event-photos figure {
+  margin: 0;
+  min-width: 0;
+}
+.portfolio .event-photos figure:first-child {
+  grid-column: 1 / -1;
+}
+.portfolio .event-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: var(--card-edge);
+  border-radius: var(--radius);
+}
+.portfolio .event-photos figcaption {
+  margin-block-start: 0.45rem;
+  text-align: start;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  .portfolio .event-photos {
+    grid-template-columns: 1fr;
+  }
+}

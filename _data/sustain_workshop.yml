@@ -1,0 +1,43 @@
+en:
+  title: SUSTAIN workshop in Sfax
+  intro: I took part in the SUSTAIN workshop with Professor Olfa Kanoun. The Digital Research Center of Sfax hosted the workshop on 25–26 November 2026. The projected FLOTTANT slide in the certificate photographs shows the marine energy sources we study.
+fr:
+  title: Atelier SUSTAIN à Sfax
+  intro: J’ai participé à l’atelier SUSTAIN avec la professeure Olfa Kanoun. Le Centre de recherche en numérique de Sfax a accueilli l’atelier les 25 et 26 novembre 2026. Sur les photos de la remise du certificat, la diapositive de FLOTTANT présente les sources d’énergie marine que nous étudions.
+ar:
+  title: ورشة SUSTAIN في صفاقس
+  intro: شاركتُ في ورشة SUSTAIN مع الأستاذة ألفة كانون. احتضن مركز البحوث في الرقميات بصفاقس الورشة يومي 25 و26 نوفمبر 2026. وتظهر في صور تسليم الشهادة شريحة من عرض FLOTTANT تبيّن مصادر الطاقة البحرية التي ندرسها.
+photos:
+  - file: sustain-podium
+    height: 1023
+    en:
+      alt: Two participants at the lectern in front of the SUSTAIN banner, one holding a microphone.
+      caption: At the lectern during the SUSTAIN workshop.
+    fr:
+      alt: Deux participantes au pupitre devant l’affiche SUSTAIN, dont l’une tient un micro.
+      caption: À la tribune de l’atelier SUSTAIN.
+    ar:
+      alt: مشاركتان عند المنصّة أمام لافتة SUSTAIN، تحمل إحداهما ميكروفونًا.
+      caption: عند منصّة ورشة SUSTAIN.
+  - file: sustain-certificate
+    height: 1152
+    en:
+      alt: Three participants during the certificate presentation, with a FLOTTANT slide projected behind them.
+      caption: The certificate presentation in front of the FLOTTANT slide.
+    fr:
+      alt: Trois personnes lors de la remise du certificat, devant une diapositive du projet FLOTTANT.
+      caption: La remise du certificat devant la diapositive de FLOTTANT.
+    ar:
+      alt: ثلاثة مشاركين أثناء تسليم الشهادة، وخلفهم شريحة من مشروع FLOTTANT.
+      caption: لحظة تسليم الشهادة أمام شاشة عرض FLOTTANT.
+  - file: sustain-group
+    height: 1152
+    en:
+      alt: Three participants facing the camera with the certificate at the Digital Research Center of Sfax.
+      caption: A group photograph with the certificate at the Digital Research Center of Sfax.
+    fr:
+      alt: Trois personnes face à l’objectif avec le certificat au Centre de recherche en numérique de Sfax.
+      caption: Photo de groupe avec le certificat au Centre de recherche en numérique de Sfax.
+    ar:
+      alt: ثلاثة مشاركين أمام الكاميرا مع الشهادة في مركز البحوث في الرقميات بصفاقس.
+      caption: صورة جماعية مع الشهادة في مركز البحوث في الرقميات بصفاقس.

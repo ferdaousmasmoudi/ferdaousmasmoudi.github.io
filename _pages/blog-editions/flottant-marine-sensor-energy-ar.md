@@ -30,7 +30,10 @@ related_posts: false
 
 يعطينا ذلك معيارًا واضحًا للتصميم. فكلّما غيّرنا وتيرة إرسال القراءات، تغيّرت ميزانية الطاقة التي على الجهاز تحقيقها. ويدرس FLOTTANT كيف يمكن للمصادر المختلفة أن تساهم في تغطية هذه الحاجة.
 
+{% include sustain-workshop.liquid %}
+
 ## المصادر
 
 - [مشروع FLOTTANT في برنامج التعاون الإيطالي التونسي، بالفرنسية](https://italietunisie.eu/fr/flottant)
 - [عرض INFO/RAC للتقنيات الأربع، بالإنجليزية](https://www.info-rac.org/communication/news/the-flottant-project-for-the-development-of-renewable-energy-in-the-mediterranean/)
+- [البرنامج الرسمي لورشة SUSTAIN (PDF)](https://www.tu-chemnitz.de/etit/messtech/SUSTAIN/images/Workshop-25-26Nov2026-Program.pdf)
