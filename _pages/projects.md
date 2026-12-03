@@ -2,33 +2,23 @@
 layout: page
 title: Research Projects
 permalink: /projects/
-description: Selected research and applied R&D projects
-subtitle: Robotics, embedded systems, energy, AI, IoT, and blockchain-based traceability
+description: Academic research in photovoltaics, energy storage, power electronics, robotics and marine energy harvesting.
 nav: true
 nav_order: 3
 ---
 
 <div class="projects-cards-page">
 
-  <div class="projects-page-head">
-    <h1>Research Projects</h1>
-    <p>
-      Selected applied research, engineering, and innovation projects across renewable energy,
-      batteries, power electronics, robotics, embedded AI, IoT, and blockchain-based traceability.
-    </p>
-  </div>
-
-  <section class="projects-page-head">
-    <h2>QUANTITECK project portfolio</h2>
-    <p>Watch NeoPoultry inside a poultry house and explore the engineering simulations behind NeoSolar and a four-axis bag palletiser.</p>
-    <p>
-      <a href="{{ '/projects/quantiteck/' | relative_url }}" lang="fr" hreflang="fr">Français</a> ·
-      <a href="{{ '/projects/quantiteck/en/' | relative_url }}" lang="en" hreflang="en">English</a> ·
-      <a href="{{ '/projects/quantiteck/ar/' | relative_url }}" lang="ar" hreflang="ar" dir="rtl">العربية</a>
-    </p>
-  </section>
-
   <section class="projects-card-grid">
+
+    <article class="project-card" id="flottant">
+      <h3>FLOTTANT — Marine Energy Harvesting</h3>
+      <p>
+        Postdoctoral research at ENIS within the Interreg NEXT Italy–Tunisia programme.
+        The project studies how to harvest marine energy for autonomous instrumentation
+        through multiphysics modelling, system identification and experimental validation.
+      </p>
+    </article>
 
     <article class="project-card">
       <div class="project-card-icon">☀️</div>
@@ -111,133 +101,6 @@ nav_order: 3
         <li>TU Chemnitz research experience</li>
         <li>Component-level PV integration studies</li>
         <li>Home-scale renewable energy concepts</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🤖</div>
-      <h3>Autonomous Agricultural Robotics</h3>
-      <p>
-        Design and control of mobile robots for agricultural environments, combining perception,
-        navigation, obstacle avoidance, and multi-sensor fusion in real operational contexts.
-      </p>
-      <ul>
-        <li>LiDAR, IMU, vision, gas, humidity, and environmental sensing</li>
-        <li>Autonomous and semi-autonomous navigation</li>
-        <li>Field robotics for smart farming applications</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🐔</div>
-      <h3>Poultry Farming Robot</h3>
-      <p>
-        AI-powered mobile robot dedicated to poultry house monitoring and operational support,
-        designed to improve biosecurity, animal welfare, and environmental supervision.
-      </p>
-      <ul>
-        <li>Mobile robotic platform for poultry environments</li>
-        <li>Environmental monitoring and decision support</li>
-        <li>Real-time sensing and intelligent supervision</li>
-      </ul>
-      <a href="{{ '/projects/quantiteck/en/neopoultry/' | relative_url }}">Explore NeoPoultry</a>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🧠</div>
-      <h3>AI-Driven Embedded Systems</h3>
-      <p>
-        Development of embedded and distributed intelligent systems capable of local inference,
-        connected task execution, and decision-making across edge and cloud environments.
-      </p>
-      <ul>
-        <li>Embedded AI and edge intelligence</li>
-        <li>Real-time processing pipelines</li>
-        <li>Connected decision-oriented architectures</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">📡</div>
-      <h3>Full-Stack IoT Platforms</h3>
-      <p>
-        End-to-end IoT system design from electronics and firmware to cloud services,
-        dashboards, and multi-protocol field connectivity.
-      </p>
-      <ul>
-        <li>Embedded boards, PCB design, and firmware</li>
-        <li>LoRa, BLE, Wi-Fi, GSM, Zigbee, RFID</li>
-        <li>Sensor orchestration and connected supervision</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🌱</div>
-      <h3>Smart Farming Ecosystem</h3>
-      <p>
-        Precision agriculture ecosystem integrating weather stations, smart irrigation,
-        connected beehives, livestock collars, and soil sensing into digital agriculture workflows.
-      </p>
-      <ul>
-        <li>IoT-enabled agricultural monitoring</li>
-        <li>Distributed smart devices in field environments</li>
-        <li>Cyber-physical Agriculture 5.0 approach</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🕹️</div>
-      <h3>Interactive Therapeutic Systems</h3>
-      <p>
-        AI-based gamified systems for physical therapy and education, using gesture recognition,
-        body tracking, and visual interaction to create immersive rehabilitation tools.
-      </p>
-      <ul>
-        <li>Body tracking and interactive feedback</li>
-        <li>Therapeutic and educational scenarios</li>
-        <li>User-centered intelligent physical computing</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🔗</div>
-      <h3>AgriTrace – Blockchain Traceability Platform</h3>
-      <p>
-        Secure agri-food traceability platform linking field operations, operator actions,
-        geolocation, timestamps, IoT data, QR/NFC interfaces, and cloud dashboards.
-      </p>
-      <ul>
-        <li>Hyperledger Fabric-based traceability logic</li>
-        <li>GS1, HACCP, auditability, and compliance orientation</li>
-        <li>Digital traceability from production to downstream operations</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">🫒</div>
-      <h3>AgriTrace Oliva</h3>
-      <p>
-        Specialized version of AgriTrace dedicated to the olive oil value chain,
-        covering harvest, transport, storage, transformation, bottling, labeling, and audit workflows.
-      </p>
-      <ul>
-        <li>Olive-to-oil traceability architecture</li>
-        <li>Role-based workflow and phase-by-phase tracking</li>
-        <li>QR-driven visibility for operators and auditors</li>
-      </ul>
-    </article>
-
-    <article class="project-card">
-      <div class="project-card-icon">📱</div>
-      <h3>FoodPath Consumer Traceability Experience</h3>
-      <p>
-        Consumer-facing product traceability concept connecting QR scanning, blockchain-backed product data,
-        producer visibility, and interactive engagement mechanisms.
-      </p>
-      <ul>
-        <li>B2C access to traceability information</li>
-        <li>Scan-based product history consultation</li>
-        <li>Bridge between public transparency and professional systems</li>
       </ul>
     </article>
 

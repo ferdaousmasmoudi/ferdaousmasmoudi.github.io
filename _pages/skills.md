@@ -218,6 +218,112 @@ subtitle: Multidisciplinary Engineering Across Robotics, Energy, AI, IoT, and Em
       <li>Architecture of secure agro-food traceability systems linked to cloud dashboards and compliance layers</li>
     </ul>
 
+    <h2 id="engineering-applications">Engineering applications</h2>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">Autonomous Agricultural Robotics</summary>
+      <p>
+        Design and control of mobile robots for agricultural environments, combining perception,
+        navigation, obstacle avoidance, and multi-sensor fusion in real operational contexts.
+      </p>
+      <ul>
+        <li>LiDAR, IMU, vision, gas, humidity, and environmental sensing</li>
+        <li>Autonomous and semi-autonomous navigation</li>
+        <li>Field robotics for smart farming applications</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">AI-Driven Embedded Systems</summary>
+      <p>
+        Development of embedded and distributed intelligent systems capable of local inference,
+        connected task execution, and decision-making across edge and cloud environments.
+      </p>
+      <ul>
+        <li>Embedded AI and edge intelligence</li>
+        <li>Real-time processing pipelines</li>
+        <li>Connected decision-oriented architectures</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">Full-Stack IoT Platforms</summary>
+      <p>
+        End-to-end IoT system design from electronics and firmware to cloud services,
+        dashboards, and multi-protocol field connectivity.
+      </p>
+      <ul>
+        <li>Embedded boards, PCB design, and firmware</li>
+        <li>LoRa, BLE, Wi-Fi, GSM, Zigbee, RFID</li>
+        <li>Sensor orchestration and connected supervision</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">Smart Farming Ecosystem</summary>
+      <p>
+        Precision agriculture ecosystem integrating weather stations, smart irrigation,
+        connected beehives, livestock collars, and soil sensing into digital agriculture workflows.
+      </p>
+      <ul>
+        <li>IoT-enabled agricultural monitoring</li>
+        <li>Distributed smart devices in field environments</li>
+        <li>Cyber-physical Agriculture 5.0 approach</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">Interactive Therapeutic Systems</summary>
+      <p>
+        AI-based gamified systems for physical therapy and education, using gesture recognition,
+        body tracking, and visual interaction to create immersive rehabilitation tools.
+      </p>
+      <ul>
+        <li>Body tracking and interactive feedback</li>
+        <li>Therapeutic and educational scenarios</li>
+        <li>User-centered intelligent physical computing</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">AgriTrace – Blockchain Traceability Platform</summary>
+      <p>
+        Secure agri-food traceability platform linking field operations, operator actions,
+        geolocation, timestamps, IoT data, QR/NFC interfaces, and cloud dashboards.
+      </p>
+      <ul>
+        <li>Hyperledger Fabric-based traceability logic</li>
+        <li>GS1, HACCP, auditability, and compliance orientation</li>
+        <li>Digital traceability from production to downstream operations</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">AgriTrace Oliva</summary>
+      <p>
+        Specialized version of AgriTrace dedicated to the olive oil value chain,
+        covering harvest, transport, storage, transformation, bottling, labeling, and audit workflows.
+      </p>
+      <ul>
+        <li>Olive-to-oil traceability architecture</li>
+        <li>Role-based workflow and phase-by-phase tracking</li>
+        <li>QR-driven visibility for operators and auditors</li>
+      </ul>
+    </details>
+
+    <details class="border-bottom py-2">
+      <summary class="font-weight-bold">FoodPath Consumer Traceability Experience</summary>
+      <p>
+        Consumer-facing product traceability concept connecting QR scanning, blockchain-backed product data,
+        producer visibility, and interactive engagement mechanisms.
+      </p>
+      <ul>
+        <li>B2C access to traceability information</li>
+        <li>Scan-based product history consultation</li>
+        <li>Bridge between public transparency and professional systems</li>
+      </ul>
+    </details>
+
     <h2>Professional &amp; Research Activities</h2>
 
     <h3>Project Leadership &amp; Coordination</h3>
@@ -249,8 +355,7 @@ subtitle: Multidisciplinary Engineering Across Robotics, Energy, AI, IoT, and Em
 
     <h2>How to Read This Page</h2>
     <p>
-      This page summarizes capabilities and technical scope. For concrete implementation examples,
-      see the <a href="{{ '/projects/' | relative_url }}">Research Projects</a> page.
+      For academic work, see <a href="{{ '/projects/' | relative_url }}">Research Projects</a>.
       For publications and scientific output, see <a href="{{ '/publications/' | relative_url }}">Publications</a>.
       For formal chronological detail, see the <a href="{{ '/assets/pdf/ModernCVFerdaous2026EN.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a>.
     </p>

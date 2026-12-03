@@ -10,9 +10,7 @@ layout: default
 <div class="qt-portfolio" lang="{{ page.lang }}" dir="{% if page.lang == 'ar' %}rtl{% else %}ltr{% endif %}">
   <div class="qt-tools">
     {% if project %}
-      <a class="qt-parent" href="{{ edition.root | relative_url }}">{{ edition.title | escape }}</a>
-    {% else %}
-      <a class="qt-parent" href="{{ '/projects/' | relative_url }}">{{ edition.all_projects | escape }}</a>
+      <a class="qt-parent" href="{{ edition.root | relative_url }}">Quantitech</a>
     {% endif %}
     <nav class="qt-languages" aria-label="{{ edition.languages | escape }}" dir="ltr">
       {% for code in languages %}
@@ -112,43 +110,68 @@ layout: default
       {%- endfor %}
     </nav>
   {% else %}
-    <header class="qt-intro">
-      <h1>{{ edition.title | escape }}</h1>
+    <header class="qt-intro qt-company-intro">
+      <h1 class="qt-brand-heading">
+        <span class="sr-only">Quantitech</span>
+        <img src="{{ '/assets/img/quantiteck/quantitech-logo.png' | relative_url }}" alt="" width="1100" height="325" class="qt-wordmark">
+      </h1>
+      <p class="qt-company-headline">{{ edition.headline | escape }}</p>
       <p class="qt-lead">{{ edition.intro | escape }}</p>
+      <div class="qt-actions">
+        <a class="qt-official" href="https://www.quantiteck.com/">
+          {{- edition.website | escape }}
+          <bdi>www.quantiteck.com</bdi></a
+        >
+        <a class="qt-read" href="#projects">{{ edition.cases_link | escape }}</a>
+      </div>
     </header>
-    <div class="qt-grid">
-      {% for card in edition.projects %}
-        {% assign case_url = edition.root | append: card.slug | append: '/' | relative_url %}
-        <article class="qt-card{% if forloop.first %} qt-feature{% endif %}">
-          <a class="qt-thumb" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">
-            <img
-              src="{{ '/assets/img/quantiteck/' | append: card.slug | append: '.webp' | relative_url }}"
-              alt="{{ card.alt | escape }}"
-              width="960"
-              height="540"
-              {% unless forloop.first %}
-                loading="lazy"
-              {% endunless %}
-            >
-          </a>
-          <div class="qt-card-copy">
-            <p class="qt-kind">{{ card.kind | escape }}</p>
-            <h2>
-              <a href="{{ case_url }}"
-                ><bdi>{{ card.name | escape }}</bdi></a
-              >
-            </h2>
-            <p class="qt-card-subject">{{ card.subject | escape }}</p>
-            <p>{{ card.summary | escape }}</p>
-            <a class="qt-read" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">
-              {{- edition.open | escape -}}
-            </a>
+    <section class="qt-services" aria-labelledby="services">
+      <h2 id="services">{{ edition.services_title | escape }}</h2>
+      <dl class="qt-service-list">
+        {% for service in edition.services %}
+          <div>
+            <dt>{{ service.name | escape }}</dt>
+            <dd>{{ service.text | escape }}</dd>
           </div>
-        </article>
-      {% endfor %}
-    </div>
+        {% endfor %}
+      </dl>
+    </section>
+    <section class="qt-projects" aria-labelledby="projects">
+      <h2 id="projects">{{ edition.cases_title | escape }}</h2>
+      <div class="qt-grid">
+        {% for card in edition.projects %}
+          {% assign case_url = edition.root | append: card.slug | append: '/' | relative_url %}
+          <article class="qt-card{% if forloop.first %} qt-feature{% endif %}">
+            <a class="qt-thumb" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">
+              <img
+                src="{{ '/assets/img/quantiteck/' | append: card.slug | append: '.webp' | relative_url }}"
+                alt="{{ card.alt | escape }}"
+                width="960"
+                height="540"
+                {% unless forloop.first %}
+                  loading="lazy"
+                {% endunless %}
+              >
+            </a>
+            <div class="qt-card-copy">
+              <p class="qt-kind">{{ card.kind | escape }}</p>
+              <h3>
+                <a href="{{ case_url }}"
+                  ><bdi>{{ card.name | escape }}</bdi></a
+                >
+              </h3>
+              <p class="qt-card-subject">{{ card.subject | escape }}</p>
+              <p>{{ card.summary | escape }}</p>
+              <a class="qt-read" href="{{ case_url }}" aria-label="{{ edition.open | escape }} – {{ card.name | escape }}">
+                {{- edition.open | escape -}}
+              </a>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </section>
     <div class="qt-contact">
-      <a href="mailto:ferdaous.masmoudi@gmail.com">{{ edition.collaborate | escape }}</a>
+      <a href="mailto:ferdaous.masmoudi@quantiteck.com">{{ edition.contact | escape }}</a>
     </div>
   {% endif %}
 </div>

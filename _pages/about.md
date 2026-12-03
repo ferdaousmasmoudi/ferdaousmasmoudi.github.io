@@ -63,27 +63,13 @@ social: true
 
       <section class="core-contrib" id="collaboration">
         <div class="cc-head">
-          <h2 class="cc-title">Innovation &amp; International Collaboration</h2>
-          <p class="cc-subtitle">Connecting engineering research, industrial innovation and education through collaborative technology development.</p>
+          <h2 class="cc-title">Research &amp; International Collaboration</h2>
+          <p class="cc-subtitle">Postdoctoral research at ENIS and opportunities for academic and industrial collaboration.</p>
         </div>
         <div class="welcome-grid">
           <article class="welcome-card">
-            <h3>NEOPOULTRY — Robotics for Food Security</h3>
-            <p>A mobile robotics development project for smart poultry farming, combining environmental monitoring, autonomous navigation and litter management. We welcome discussions on pilot deployments, industrial partnerships and technology commercialization.</p>
-            <a class="cc-link" href="{{ '/projects/quantiteck/en/neopoultry/' | relative_url }}">Watch the poultry house field trial</a>
-          </article>
-          <article class="welcome-card">
             <h3>FLOTTANT — Marine Energy Innovation</h3>
             <p>Postdoctoral research within INTERREG NEXT Italy–Tunisia, focused on marine energy harvesting, autonomous instrumentation, modeling and experimental validation.</p>
-          </article>
-          <article class="welcome-card">
-            <h3>QUANTITECK — Applied Engineering R&amp;D</h3>
-            <p>Robotics, intelligent embedded systems, industrial IoT and multidisciplinary engineering solutions.</p>
-            <p><strong>Project portfolio</strong><br>
-              <a href="{{ '/projects/quantiteck/' | relative_url }}" lang="fr" hreflang="fr">Français</a> ·
-              <a href="{{ '/projects/quantiteck/en/' | relative_url }}" lang="en" hreflang="en">English</a> ·
-              <a href="{{ '/projects/quantiteck/ar/' | relative_url }}" lang="ar" hreflang="ar" dir="rtl">العربية</a>
-            </p>
           </article>
           <article class="welcome-card">
             <h3>Academic &amp; Industrial Partnerships</h3>
@@ -92,7 +78,7 @@ social: true
         </div>
         <div class="home-cta">
           <a class="home-btn primary" href="mailto:ferdaous.masmoudi@gmail.com?subject=International%20collaboration">Discuss a collaboration</a>
-          <a class="home-btn secondary" href="https://quantiteck.com/">QUANTITECK</a>
+          <a class="home-btn secondary" href="{{ '/projects/' | relative_url }}">Research projects</a>
         </div>
       </section>
 
@@ -338,6 +324,12 @@ social: true
         <h3>Co-Founder &amp; R&amp;D Director</h3>
         <p>
           <strong>QUANTITECK</strong> — Research, engineering, and technology development in robotics, intelligent embedded systems, industrial IoT, and smart engineering solutions.
+        </p>
+        <p>
+          <strong>Quantitech company profile, services and projects</strong><br>
+          <a href="{{ '/quantitech/' | relative_url }}" lang="fr" hreflang="fr">Français</a> ·
+          <a href="{{ '/quantitech/en/' | relative_url }}" lang="en" hreflang="en">English</a> ·
+          <a href="{{ '/quantitech/ar/' | relative_url }}" lang="ar" hreflang="ar" dir="rtl">العربية</a>
         </p>
 
         <h2 class="cc-title">Academic Qualifications</h2>

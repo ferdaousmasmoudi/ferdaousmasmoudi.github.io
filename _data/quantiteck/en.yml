@@ -1,15 +1,27 @@
-root: /projects/quantiteck/en/
+root: /quantitech/en/
 language_name: English
 seconds: s
 enlarge: Enlarge image
-title: QUANTITECK projects
-intro: "A robot moves through a poultry house, a brush follows a row of solar panels, and a gripper sets a bag onto a pallet. These three projects show how the team designs each movement around the place where it happens."
-all_projects: Research projects
+headline: Robotics and connected systems
+intro: Quantitech is an engineering company based in Sfax, Tunisia. It designs mobile robots, automated equipment and monitoring tools for farms and industrial sites. Ferdaous Masmoudi co-founded the company and leads its research and development.
 languages: Language
 open: View project
-more: More QUANTITECK projects
+more: More projects from Quantitech
 watch: Watch the clip
-collaborate: Contact Ferdaous Masmoudi
+website: Official website
+contact: Contact Quantitech
+services_title: Services
+cases_title: Company projects
+cases_link: View projects
+services:
+  - name: Robotics and mechatronics
+    text: Mobile robot design, from the chassis to the embedded controls and navigation sensors.
+  - name: Industrial automation
+    text: Design of material-handling stations. Simulation lets the team examine how a load is picked up, transferred and set down before prototyping.
+  - name: Instrumentation and IoT
+    text: Integration of field sensors, data acquisition and transmission of readings for remote monitoring.
+  - name: Software and traceability
+    text: Web and mobile interfaces for reviewing measurements, monitoring equipment and tracing agricultural products along their supply chain.
 projects:
   - slug: neopoultry
     name: NeoPoultry
