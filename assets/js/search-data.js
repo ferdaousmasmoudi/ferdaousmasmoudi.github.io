@@ -51,7 +51,40 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-from-modeling-to-experimental-validation-design-of-a-dual-axis-solar-tracking-system",
+        },{id: "post-how-could-a-marine-sensor-power-its-next-reading",
+        
+          title: "How could a marine sensor power its next reading?",
+        
+        description: "A question from my FLOTTANT workshop presentation connects four marine energy sources to one practical test of autonomy.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/flottant-marine-sensor-energy/";
+          
+        },
+      },{id: "post-what-should-a-temperature-chart-show-when-a-reading-goes-missing",
+        
+          title: "What should a temperature chart show when a reading goes missing?",
+        
+        description: "A DHT11, an Arduino and a short Python log make a useful exercise in reading time as carefully as temperature.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/dht11-temperature-log/";
+          
+        },
+      },{id: "post-what-a-discharge-test-reveals-about-a-solar-battery",
+        
+          title: "What a discharge test reveals about a solar battery",
+        
+        description: "A photograph from my doctoral thesis shows how we compared a manufacturer’s discharge curve with measurements from a lead-acid battery on the bench.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/battery-discharge-bench/";
+          
+        },
+      },{id: "post-from-modeling-to-experimental-validation-design-of-a-dual-axis-solar-tracking-system",
         
           title: "From Modeling to Experimental Validation: Design of a Dual-Axis Solar Tracking System",
         
