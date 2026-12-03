@@ -84,11 +84,11 @@ ninja.data = [{
             window.location.href = "/blog/2026/flottant-marine-sensor-energy/";
           
         },
-      },{id: "post-what-should-a-temperature-chart-show-when-a-reading-goes-missing",
+      },{id: "post-measuring-temperature-with-freshtech-from-python-to-raspberry-pi",
         
-          title: "What should a temperature chart show when a reading goes missing?",
+          title: "Measuring temperature with FreshTech, from Python to Raspberry Pi",
         
-        description: "A DHT11, an Arduino and a short Python log make a useful exercise in reading time as carefully as temperature.",
+        description: "A temperature average in Python leads to a DHT11 on Arduino, then to programming a Raspberry Pi over SSH from the command line.",
         section: "Posts",
         handler: () => {
           
