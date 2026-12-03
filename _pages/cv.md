@@ -1,10 +1,15 @@
 ---
 layout: page
+card_listing: true
 title: Curriculum Vitae
 nav: false
 permalink: /cv/
 description: Professional CV of Ferdaous Masmoudi
 ---
+
+<div class="cv-sections" markdown="block">
+
+<section class="reading-panel" markdown="block">
 
 ## Education
 
@@ -24,6 +29,10 @@ description: Professional CV of Ferdaous Masmoudi
 
 **Baccalaureate in Mathematics** (2006)
 - Lycée Pilote Ariana, Ariana, Tunisia
+
+</section>
+
+<section class="reading-panel" markdown="block">
 
 ## Professional Experience
 
@@ -45,6 +54,10 @@ description: Professional CV of Ferdaous Masmoudi
 - Contract-based Lecturer at multiple institutions
 - Courses: Computer-Based Instrumentation, Open-Source Development, Mechatronics
 
+</section>
+
+<section class="reading-panel" markdown="block">
+
 ## Research Expertise
 
 - Nonlinear Modeling and Parameter Identification
@@ -54,16 +67,24 @@ description: Professional CV of Ferdaous Masmoudi
 - Power Electronics and DC/DC Converters
 - IoT and Cloud-enabled Supervision
 
+</section>
+
+<section class="reading-panel" markdown="block">
+
 ## Technical Skills
 
-**Programming**: C++, Python, MATLAB, Bash, GNU Make
-**Embedded**: STM32, ESP32, Arduino, Jetson, Raspberry Pi
-**Simulation**: MATLAB/Simulink, LabVIEW, Proteus
-**Hardware**: PCB Design (Altium, KiCad), Firmware Development
-**IoT**: MQTT, LoRa, Zigbee, Wi-Fi, BLE, Modbus
-**Robotics**: ROS/ROS2, Gazebo
-**Web/Mobile**: Android (Kotlin), REST APIs, Firebase
+**Programming**: C++, Python, MATLAB, Bash, GNU Make<br>
+**Embedded**: STM32, ESP32, Arduino, Jetson, Raspberry Pi<br>
+**Simulation**: MATLAB/Simulink, LabVIEW, Proteus<br>
+**Hardware**: PCB Design (Altium, KiCad), Firmware Development<br>
+**IoT**: MQTT, LoRa, Zigbee, Wi-Fi, BLE, Modbus<br>
+**Robotics**: ROS/ROS2, Gazebo<br>
+**Web/Mobile**: Android (Kotlin), REST APIs, Firebase<br>
 **AI/Vision**: OpenCV, YOLO, TensorFlow Lite
+
+</section>
+
+<section class="reading-panel" markdown="block">
 
 ## Languages
 
@@ -72,6 +93,8 @@ description: Professional CV of Ferdaous Masmoudi
 - English (Professional)
 - German (Basic)
 
----
+</section>
 
-[Download Full CV (PDF)](/assets/pdf/CV_Ferdaous_Masmoudi_General_Electrical_Engineering_2026.pdf)
+</div>
+
+[Download Full CV (PDF)](/assets/pdf/CV_Ferdaous_Masmoudi_General_Electrical_Engineering_2026.pdf){: .home-btn .primary }

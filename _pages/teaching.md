@@ -1,5 +1,6 @@
 ---
 layout: page
+inline_header: true
 title: teaching
 permalink: /teaching/
 description: Courses, labs, and pedagogical approach in engineering and applied sciences.
@@ -9,7 +10,7 @@ nav_order: 4
 
 <div class="teaching-page">
 
-  <section class="teaching-hero">
+  <section class="teaching-hero page-banner">
     <p class="teaching-kicker">Higher Education Teaching Experience</p>
     <h1 class="teaching-title">Teaching in Engineering, Mechatronics, and Applied Sciences</h1>
     <p class="teaching-intro">

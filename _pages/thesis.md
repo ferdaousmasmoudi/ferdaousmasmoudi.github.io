@@ -1,5 +1,6 @@
 ---
 layout: page
+inline_header: true
 title: Thesis
 permalink: /thesis/
 description: PhD thesis in English and French with book and scroll views
@@ -10,7 +11,7 @@ description: PhD thesis in English and French with book and scroll views
     .thesis-fullbleed { width: 100%; }
 
     .thesis-wrap {
-      width: min(1400px, 96vw);
+      width: 100%;
       margin: 0 auto;
       padding: 10px 0 30px;
     }
@@ -194,7 +195,7 @@ description: PhD thesis in English and French with book and scroll views
   </style>
 
   <div class="thesis-wrap">
-    <div class="thesis-topbar">
+    <div class="thesis-topbar page-banner">
       <div>
         <h1 class="thesis-title">PhD Thesis</h1>
         <p class="thesis-doc-title" id="docTitle">Optimization of Stand-Alone Photovoltaic Systems</p>

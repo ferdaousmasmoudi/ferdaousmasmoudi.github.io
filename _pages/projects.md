@@ -1,5 +1,6 @@
 ---
 layout: page
+card_listing: true
 title: Research Projects
 permalink: /projects/
 description: Academic research in photovoltaics, energy storage, power electronics, robotics and marine energy harvesting.
@@ -12,7 +13,7 @@ nav_order: 3
   <section class="projects-card-grid">
 
     <article class="project-card" id="flottant">
-      <h3>FLOTTANT — Marine Energy Harvesting</h3>
+      <h2>FLOTTANT — Marine Energy Harvesting</h2>
       <p>
         Postdoctoral research at ENIS within the Interreg NEXT Italy–Tunisia programme.
         The project studies how to harvest marine energy for autonomous instrumentation
@@ -22,7 +23,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">☀️</div>
-      <h3>Dual-Axis Solar Tracker System</h3>
+      <h2>Dual-Axis Solar Tracker System</h2>
       <p>
         Design, simulation, implementation, and experimental validation of a dual-axis photovoltaic
         tracking system integrating sensors, control strategies, real-time acquisition, and cloud-linked supervision.
@@ -36,7 +37,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">🔋</div>
-      <h3>Battery Observation &amp; Management Systems (BOMS)</h3>
+      <h2>Battery Observation &amp; Management Systems (BOMS)</h2>
       <p>
         Embedded systems for battery monitoring, state estimation, health supervision,
         and energy management, including real-world validation and model-based analysis.
@@ -50,7 +51,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">⚡</div>
-      <h3>Power Electronics &amp; Converter Control</h3>
+      <h2>Power Electronics &amp; Converter Control</h2>
       <p>
         Modeling, optimization, and control of static converters for renewable energy
         and intelligent electrical systems, including MPPT-oriented power stages.
@@ -64,7 +65,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">🔍</div>
-      <h3>Battery Parameter Estimation &amp; State Monitoring</h3>
+      <h2>Battery Parameter Estimation &amp; State Monitoring</h2>
       <p>
         Research on lead-acid and lithium-ion battery modeling, real-time parameter estimation,
         and state-of-charge observation for intelligent energy systems and hybrid applications.
@@ -78,7 +79,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">🚗</div>
-      <h3>Smart Electric Vehicles</h3>
+      <h2>Smart Electric Vehicles</h2>
       <p>
         Applied research activities around intelligent electric mobility systems,
         with emphasis on energy behavior, storage supervision, and smart control approaches.
@@ -92,7 +93,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">🏠</div>
-      <h3>Residential Photovoltaic Integration</h3>
+      <h2>Residential Photovoltaic Integration</h2>
       <p>
         Early work on the integration of photovoltaic systems in residential environments,
         focused on decentralized renewable energy usage and simulation-based optimization.
@@ -106,7 +107,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">🌍</div>
-      <h3>Photovoltaic-Powered Robotic Systems</h3>
+      <h2>Photovoltaic-Powered Robotic Systems</h2>
       <p>
         Applied research on coupling renewable energy systems with robotic platforms,
         exploring autonomous power strategies for intelligent field machines.
@@ -120,7 +121,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">📈</div>
-      <h3>Optimization of Photovoltaic Systems</h3>
+      <h2>Optimization of Photovoltaic Systems</h2>
       <p>
         Research and development activities on photovoltaic system modeling, optimization,
         performance analysis, and intelligent control strategies.
@@ -134,7 +135,7 @@ nav_order: 3
 
     <article class="project-card">
       <div class="project-card-icon">🛠️</div>
-      <h3>Embedded Mechatronic Teaching Platforms</h3>
+      <h2>Embedded Mechatronic Teaching Platforms</h2>
       <p>
         Development of educational and prototyping platforms combining mechatronics,
         embedded systems, instrumentation, and applied engineering experimentation.

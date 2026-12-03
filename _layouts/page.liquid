@@ -9,12 +9,20 @@ layout: default
 {% endif %}
 
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-description">{{ page.description }}</p>
-  </header>
+  {% unless page.inline_header %}
+    <header class="post-header">
+      <h1 class="post-title">{{ page.title }}</h1>
+      {% if page.description %}
+        <p class="post-description">{{ page.description }}</p>
+      {% endif %}
+    </header>
+  {% endunless %}
 
-  <article>
+  <article
+    {% unless page.card_listing or page.inline_header %}
+      class="reading-panel"
+    {% endunless %}
+  >
     {{ content }}
   </article>
 

@@ -21,18 +21,15 @@ pagination:
   {% assign blog_name_size = site.blog_name | size %}
   {% assign blog_description_size = site.blog_description | size %}
 
-  <h1 class="page-title">Blog</h1>
-
-  {% if blog_name_size > 0 or blog_description_size > 0 %}
-    <div class="blog-hero">
-      <div class="blog-hero-grid">
-        <div class="blog-hero-copy">
-          <h1>{{ site.blog_name }}</h1>
-          <p class="blog-lead">{{ site.blog_description }}</p>
-        </div>
-      </div>
-    </div>
-  {% endif %}
+  <header class="blog-hero page-banner">
+    {% if blog_name_size > 0 %}
+      <p class="page-kicker">Blog</p>
+      <h1>{{ site.blog_name }}</h1>
+    {% else %}
+      <h1>Blog</h1>
+    {% endif %}
+    {% if blog_description_size > 0 %}<p class="blog-lead">{{ site.blog_description }}</p>{% endif %}
+  </header>
 
   {% assign featured_posts = site.posts | where: "featured", "true" %}
   {% if featured_posts.size > 0 %}
