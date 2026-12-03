@@ -28,25 +28,14 @@ enetcom:
 iit:
   name: IIT Sfax
   label: International Institute of Technology
-  intro: I teach introductory mechatronics through the FreshTech labs. In the mechanical engineering programme, I teach mechatronic prototyping with IIT ROVER X4 and lead an industrial workshop.
+  intro: I teach first-year mechatronics through FreshTech. In the mechanical engineering programme, I teach mechatronic prototyping with IIT ROVER X4 and lead an industrial workshop.
   fresh:
-    title: FreshTech · Five mechatronics labs
+    title: FreshTech · From Python to remote temperature monitoring
     level: First year · Mechatronics degree
-    body: Four fictional cold rooms provide the starting point. Across five labs, students move from typing readings into Python to collecting measurements from a physical sensor.
-    steps:
-      - ["Working with temperatures", "Enter readings for four rooms in Python, calculate summary values and plot the differences."]
-      - ["Temperature alerts", "Use conditions to classify a reading as normal, near a limit or in alert."]
-      - ["Simulating four sensors", "Update four virtual temperature readings over time and display them with Matplotlib."]
-      - ["Reading a DHT11", "Read room temperature from an Arduino over USB and save timestamped readings to a CSV file."]
-      - [
-          "Following a remote sensor",
-          "Follow a DHT11 attached to a Raspberry Pi by reading its CSV log over SSH and plotting a rolling window in Python.",
-        ]
-    data_label: View the simulated readings (°C)
-    time_label: Time (min)
-    video_label: Animation of five simulated temperatures per room in FreshTech lab 03
-    caption: Five simulated readings for each of four virtual cold rooms, from minute 0 to minute 4. The data come from the TP03 simulator.
-    read: Read the DHT11 lab article
+    body: Students start with a short Python script that averages temperatures they enter themselves. They then program an Arduino to read a DHT11 sensor and send its measurements over USB to Python on their computer. Finally, they connect the sensor to a Raspberry Pi, log in over SSH, and write and run Python programs at the command line (CLI).
+    video_label: The FreshTech temperature sensor connected first to an Arduino and then to a Raspberry Pi
+    caption: The Arduino sends readings to the computer over USB. In the Raspberry Pi setup, Python runs on the Pi and the student works in its terminal over SSH.
+    read: See the FreshTech code examples
   rover:
     title: Mechatronic prototyping · IIT ROVER X4
     level: Third year · Mechanical engineering

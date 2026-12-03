@@ -1,18 +1,18 @@
 ---
 layout: post
-title: What should a temperature chart show when a reading goes missing?
-description: A DHT11, an Arduino and a short Python log make a useful exercise in reading time as carefully as temperature.
+title: Measuring temperature with FreshTech, from Python to Raspberry Pi
+description: A temperature average in Python leads to a DHT11 on Arduino, then to programming a Raspberry Pi over SSH from the command line.
 date: "2026-12-03"
 author: Dr.-Ing. Ferdaous Masmoudi
 lang: en
 edition_root: /blog/2026/dht11-temperature-log/
 edition_date: 3 December 2026
 permalink: /blog/2026/dht11-temperature-log/
-thumbnail: /assets/img/blog/archive-notes/temperature-log.webp
-image_alt: Five illustrative temperature readings plotted at zero, two, four, eight and ten seconds, with a gap at six seconds.
-image_caption: Teaching figure generated from five invented readings. The shaded band marks the expected instant at six seconds, when no value is available.
-image_width: 1392
-image_height: 725
+thumbnail: /assets/img/teaching/freshtech-systems.webp
+image_alt: Two setups for a DHT11 sensor. An Arduino sends data over USB to Python on a computer. A Raspberry Pi reads the sensor and is accessed through an SSH terminal.
+image_caption: The Arduino sends readings to the computer over USB. In the Raspberry Pi setup, Python runs on the Pi and the student works in its terminal over SSH.
+image_width: 1000
+image_height: 480
 related_posts: false
 categories:
   - teaching
@@ -22,21 +22,42 @@ tags:
   - python
 ---
 
-In a first-year mechatronics exercise I prepared at IIT, an Arduino sends temperature readings from a DHT11 to a Python program. The sensor measures the air in the classroom. A cold room supplies the teaching scenario. What should the chart show if a reading never arrives? I ask this before introducing any alarm threshold.
+In FreshTech, my first-year mechatronics students at IIT Sfax follow a temperature reading from a few lines of Python on their computer to a sensor they can access remotely.
+
+## Start with a few lines of Python
+
+Students enter values themselves before connecting any hardware. With these three example temperatures, the script prints an average of 20.0 °C.
+
+```python
+temperatures = [19.5, 20.0, 20.5]
+average = sum(temperatures) / len(temperatures)
+print(f"{average:.1f} °C")
+```
+
+## Read a DHT11 with an Arduino
+
+Students program an Arduino board to read the DHT11. Once the sensor and serial port have been initialized, the sketch sends valid temperatures over USB. A Python program on the computer can now read those values from the serial port.
+
+```cpp
+float temperature = dht.readTemperature();
+if (!isnan(temperature)) {
+  Serial.println(temperature, 1);
+}
+```
 
 {% include blog-archive-figure.liquid %}
 
-## Try reading the horizontal axis
+## Program the Raspberry Pi over SSH
 
-In the illustrated example, a reading is expected every two seconds. Values arrive at 0, 2, 4, 8 and 10 seconds. Plotting them at five equally spaced positions makes the interval between the third and fourth readings look just like the others. Recording elapsed time for each accepted value reveals the four-second gap. The figure leaves a break there. We have two neighbours, 25 °C and 26 °C, and no observation at six seconds.
+The DHT11 now connects directly to the Raspberry Pi. Students open an SSH session from their computer and use the Pi’s command line to write and run Python. If they save their acquisition program as `mesure.py`, they can start it in the remote terminal with the command below. The script reads the sensor on the Pi and records the measurements.
 
-## Let the file answer the question
+```bash
+python3 mesure.py
+```
 
-In the lab, an early check is to see a numeric temperature arrive in the Arduino serial monitor. Python can then read the serial stream line by line, with a timeout. For each usable value, the program stores the time and temperature in a CSV file. An empty line or invalid value can be skipped without introducing a spurious zero into the record.
+[FreshTech in the IIT teaching programme](/teaching/#freshtech)
 
-A short exercise for the reader is to plot the five points twice, once against sample number and once against elapsed seconds. Both plots contain exactly the same temperatures. Only the second lets a reader see how long the instrument went between those two observations.
+## Technical references
 
-## Sources
-
-- [Adafruit guide to testing a DHT sensor with Arduino](https://learn.adafruit.com/dht/using-a-dhtxx-sensor-with-arduino)
-- [pySerial documentation on reading lines and timeouts](https://pyserial.readthedocs.io/en/latest/shortintro.html)
+- [Reading a DHT sensor with Arduino](https://learn.adafruit.com/dht/using-a-dhtxx-sensor-with-arduino)
+- [Raspberry Pi remote access over SSH](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh)

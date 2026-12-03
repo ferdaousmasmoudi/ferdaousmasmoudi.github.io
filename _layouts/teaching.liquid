@@ -2,7 +2,6 @@
 layout: page
 ---
 {% assign t = site.data.teaching[page.lang] %}
-{% assign readings = site.data.teaching.freshtech_readings %}
 {% assign edition = '' %}
 {% unless page.lang == 'en' %}{% assign edition = page.lang | append: '/' %}{% endunless %}
 {% assign media = '/assets/img/teaching/' %}
@@ -87,70 +86,29 @@ layout: page
       <a href="https://iit.tn/">{{ t.iit.label }}</a>
     </div>
     <div class="teaching-grid">
-      <article id="freshtech" class="teaching-card course-card course-wide">
-        <p class="course-level">{{ t.iit.fresh.level }}</p>
-        <h3>{{ t.iit.fresh.title }}</h3>
-        <p>{{ t.iit.fresh.body }}</p>
-        <div class="course-split course-lab">
-          <ol class="freshtech-list">
-            {% for step in t.iit.fresh.steps %}
-              <li>
-                <bdi class="tp-number" dir="ltr">TP 0{{ forloop.index }}</bdi>
-                <div>
-                  <strong>{{ step[0] }}</strong>
-                  <p>{{ step[1] }}</p>
-                </div>
-              </li>
-            {% endfor %}
-          </ol>
-          <div>
-            <figure class="course-figure">
-              <video
-                controls
-                playsinline
-                preload="none"
-                width="1008"
-                height="602"
-                poster="{{ media | append: 'freshtech-tp03.webp' | relative_url }}"
-                aria-label="{{ t.iit.fresh.video_label | escape }}"
-                aria-describedby="freshtech-caption"
-              >
-                <source src="{{ '/assets/video/teaching/freshtech-tp03.mp4' | relative_url }}" type="video/mp4">
-                <a href="{{ '/assets/video/teaching/freshtech-tp03.mp4' | relative_url }}">{{ t.iit.fresh.video_label }}</a>
-              </video>
-              <figcaption id="freshtech-caption">{{ t.iit.fresh.caption }}</figcaption>
-            </figure>
-            <details class="freshtech-readings">
-              <summary>{{ t.iit.fresh.data_label }}</summary>
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">{{ t.iit.fresh.time_label }}</th>
-                    {% for room in readings.rooms %}
-                      <th scope="col">
-                        <bdi>{{ room }}</bdi>
-                      </th>
-                    {% endfor %}
-                  </tr>
-                </thead>
-                <tbody>
-                  {% for sample in readings.samples %}
-                    <tr>
-                      {% for value in sample -%}
-                        {%- if forloop.first %}
-                          <th scope="row">{{ value }}</th>
-                        {% else %}
-                          <td>{{ value }}</td>
-                        {% endif -%}
-                      {%- endfor %}
-                    </tr>
-                  {% endfor %}
-                </tbody>
-              </table>
-            </details>
-          </div>
+      <article id="freshtech" class="teaching-card course-card course-wide course-split">
+        <div>
+          <p class="course-level">{{ t.iit.fresh.level }}</p>
+          <h3>{{ t.iit.fresh.title }}</h3>
+          <p>{{ t.iit.fresh.body }}</p>
+          <a class="course-link" href="{{ '/blog/2026/dht11-temperature-log/' | append: edition | relative_url }}">{{ t.iit.fresh.read }}</a>
         </div>
-        <a class="course-link" href="{{ '/blog/2026/dht11-temperature-log/' | append: edition | relative_url }}">{{ t.iit.fresh.read }}</a>
+        <figure class="course-figure">
+          <video
+            controls
+            playsinline
+            preload="none"
+            width="1000"
+            height="480"
+            poster="{{ media | append: 'freshtech-systems.webp' | relative_url }}"
+            aria-label="{{ t.iit.fresh.video_label | escape }}"
+            aria-describedby="freshtech-caption"
+          >
+            <source src="{{ '/assets/video/teaching/freshtech-systems.mp4' | relative_url }}" type="video/mp4">
+            <a href="{{ '/assets/video/teaching/freshtech-systems.mp4' | relative_url }}">{{ t.iit.fresh.video_label }}</a>
+          </video>
+          <figcaption id="freshtech-caption">{{ t.iit.fresh.caption }}</figcaption>
+        </figure>
       </article>
       <article id="rover-x4" class="teaching-card course-card course-wide course-split">
         <div>

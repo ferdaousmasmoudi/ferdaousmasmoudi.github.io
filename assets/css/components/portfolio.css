@@ -1070,62 +1070,13 @@ main.portfolio {
 .portfolio .course-split .course-figure {
   margin: 0;
 }
-.portfolio .course-lab {
-  align-items: start;
-  margin-block: 1.3rem 0.8rem;
-}
-.portfolio .freshtech-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.portfolio .freshtech-list li {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  align-items: baseline;
-  gap: 0.7rem;
-  padding-block: 0.55rem;
-  border-block-start: var(--card-edge);
-}
-.portfolio .freshtech-list li:first-child {
-  border: 0;
-  padding-block-start: 0;
-}
-.portfolio .tp-number {
-  padding: 0.12rem 0.36rem;
-  border-radius: 5px;
-  color: var(--blue);
-  background: var(--surface-tint);
-  font-size: 0.76rem;
-  font-weight: 650;
-  font-variant-numeric: tabular-nums;
-}
-.portfolio .freshtech-list strong {
-  color: var(--ink);
-}
-.portfolio .freshtech-list p {
-  margin: 0.1rem 0 0;
-}
-.portfolio .freshtech-readings {
-  margin-block-start: 0.8rem;
-  color: var(--muted);
-  font-size: 0.86rem;
-}
-.portfolio .freshtech-readings summary,
 .portfolio .course-link {
   color: var(--blue);
   font-weight: 600;
 }
-.portfolio .freshtech-readings table {
-  width: 100%;
-  margin: 0.5rem 0;
-  border-collapse: collapse;
-  font-variant-numeric: tabular-nums;
-}
-.portfolio .freshtech-readings :is(td, th) {
-  border-block-end: var(--card-edge);
-  text-align: center;
-  padding: 0.3rem 0.1rem;
+.portfolio .archive-note[dir="rtl"] pre {
+  direction: ltr;
+  text-align: left;
 }
 .portfolio .rover-views {
   display: grid;

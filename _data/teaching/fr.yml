@@ -28,25 +28,14 @@ enetcom:
 iit:
   name: IIT Sfax
   label: Institut international de technologie
-  intro: J’enseigne la mécatronique en première année à travers les TP FreshTech. En cycle ingénieur de génie mécanique, j’enseigne le prototypage mécatronique avec le rover IIT ROVER X4 ainsi que le module Workshop.
+  intro: J’enseigne la mécatronique en première année avec FreshTech. En cycle ingénieur de génie mécanique, j’enseigne le prototypage mécatronique avec le rover IIT ROVER X4 ainsi que le module Workshop.
   fresh:
-    title: FreshTech · Cinq TP de mécatronique
+    title: FreshTech · De Python à la mesure à distance
     level: 1ʳᵉ année · Licence en mécatronique
-    body: Quatre chambres froides fictives servent de fil conducteur. En cinq TP, les étudiants passent de températures saisies dans Python aux mesures d’un capteur physique.
-    steps:
-      - ["Traiter des températures", "Saisir les relevés de quatre chambres dans Python, calculer des indicateurs et représenter les écarts."]
-      - ["Déclencher une alerte", "Écrire des conditions pour distinguer un état normal, un état de vigilance et une alerte."]
-      - ["Simuler quatre capteurs", "Actualiser les valeurs de quatre capteurs virtuels au fil du temps et les tracer avec Matplotlib."]
-      - ["Lire un DHT11", "Relever la température ambiante via un Arduino relié en USB et enregistrer les mesures horodatées dans un fichier CSV."]
-      - [
-          "Suivre un capteur à distance",
-          "Lire par SSH le journal CSV d’un DHT11 raccordé à un Raspberry Pi et tracer dans Python les dernières mesures.",
-        ]
-    data_label: Consulter les valeurs simulées (°C)
-    time_label: Temps (min)
-    video_label: Animation des cinq températures simulées par chambre dans le TP03 de FreshTech
-    caption: Quatre chambres froides virtuelles et cinq instants simulés, de la minute 0 à la minute 4. Les données proviennent du simulateur du TP03.
-    read: Lire l’article sur le TP du DHT11
+    body: Les étudiants commencent par un court script Python qui calcule la moyenne de températures saisies à la main. Ils programment ensuite une carte Arduino pour lire un DHT11 et transmettre ses mesures par USB à Python sur leur ordinateur. Enfin, ils raccordent le capteur à un Raspberry Pi, s’y connectent en SSH et écrivent et exécutent leurs programmes Python en ligne de commande (CLI).
+    video_label: Le capteur du projet FreshTech, d’abord sur Arduino puis sur Raspberry Pi
+    caption: L’Arduino transmet les mesures à l’ordinateur par USB. Avec le Raspberry Pi, Python s’exécute sur le Pi et l’étudiant travaille dans son terminal via SSH.
+    read: Voir les exemples de code FreshTech
   rover:
     title: Prototypage mécatronique · IIT ROVER X4
     level: 3ᵉ année · Cycle ingénieur en génie mécanique
