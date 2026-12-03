@@ -25,10 +25,17 @@ ninja.data = [{
           },
         },{id: "nav-research-projects",
           title: "Research Projects",
-          description: "Selected research and applied R&amp;D projects",
+          description: "Academic research in photovoltaics, energy storage, power electronics, robotics and marine energy harvesting.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
+          },
+        },{id: "nav-quantitech",
+          title: "Quantitech",
+          description: "Quantitech est une société d’ingénierie basée à Sfax, en Tunisie. Elle conçoit des robots mobiles, des équipements automatisés et des outils de suivi pour les exploitations agricoles et les sites industriels. Ferdaous Masmoudi en est cofondatrice et dirige la recherche et le développement.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/quantitech/";
           },
         },{id: "nav-teaching",
           title: "teaching",
