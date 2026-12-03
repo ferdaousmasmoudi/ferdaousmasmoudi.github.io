@@ -12,9 +12,8 @@
   --line: #d3deea;
   --blue-wash: #deebff;
   --mint-wash: #e6f6ef;
-  --banner:
-    radial-gradient(ellipse at 100% 8%, var(--mint-wash), transparent 40%),
-    linear-gradient(117deg, var(--blue-wash), var(--surface-tint) 53%, var(--surface));
+  --corner-glow: radial-gradient(ellipse at 100% 8%, var(--mint-wash), transparent 40%);
+  --banner: var(--corner-glow), linear-gradient(117deg, var(--blue-wash), var(--surface-tint) 53%, var(--surface));
   --stripe: linear-gradient(145deg, #2d6cdf 15%, #4399b9 70%, #20c997);
   --card-shadow: 0 4px 16px rgb(22 54 94 / 5%);
   --card-edge: 1px solid var(--line);
