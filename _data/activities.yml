@@ -1,0 +1,87 @@
+en:
+  root: /activities/
+  nav: Activities
+  title: Scientific and professional activities
+  intro: Photographs and participation reports from workshops and industry visits, alongside papers published in conference proceedings.
+  language: Page language
+  sections: Activity categories
+  workshops: Workshops
+  conferences: Conferences
+  visits: Industry visits
+  sustain:
+    title: SUSTAIN in Sfax
+    date: 25–26 November 2026 · Digital Research Center of Sfax
+    description: At SUSTAIN, we shared the FLOTTANT team’s work on harvesting energy at sea to power sensors. Professor Olfa Kanoun honoured the team and introduced our work as a success story.
+    report: Participation report (PDF)
+    gallery: Three photographs and a thank-you
+  visit:
+    title: Inside InspireTech with IIT students
+    detail: Sousse · IIT mechanical engineering workshop
+    description: I joined third-year mechanical engineering students from the International Institute of Technology for an industry visit to InspireTech.
+    link: View the photograph and teaching note
+  proceedings: Conference paper (DOI)
+  city_2019: 21–24 March 2019 · Istanbul, Türkiye
+  city_2016: 21–24 March 2016 · Leipzig, Germany
+  summary_2019: We compared control algorithms that track the maximum power point of a photovoltaic system.
+  summary_2016: We studied how to extract the internal parameters of single- and double-diode models of a monocrystalline solar cell.
+fr:
+  root: /activities/fr/
+  nav: Activités
+  title: Activités scientifiques et professionnelles
+  intro: Photos et comptes rendus d’ateliers et de visites industrielles, ainsi que les travaux publiés dans les actes de conférences.
+  language: Langue de la page
+  sections: Catégories d’activités
+  workshops: Ateliers
+  conferences: Conférences
+  visits: Visites industrielles
+  sustain:
+    title: L’atelier SUSTAIN à Sfax
+    date: 25 et 26 novembre 2026 · Centre de recherche en numérique de Sfax
+    description: À SUSTAIN, nous avons partagé les travaux de l’équipe FLOTTANT sur la récupération d’énergie en mer pour alimenter des capteurs. La professeure Olfa Kanoun a mis notre équipe à l’honneur et présenté son parcours comme un exemple de réussite.
+    report: Compte rendu de participation (PDF)
+    gallery: Trois photos et un mot de remerciement
+  visit:
+    title: Chez InspireTech avec les élèves ingénieurs de l’IIT
+    detail: Sousse · Workshop de génie mécanique de l’IIT
+    description: J’ai accompagné les élèves de troisième année du cycle ingénieur en génie mécanique de l’Institut international de technologie lors d’une visite industrielle chez InspireTech.
+    link: Voir la photo et le contexte pédagogique
+  proceedings: Article dans les actes (DOI)
+  city_2019: 21–24 mars 2019 · Istanbul, Turquie
+  city_2016: 21–24 mars 2016 · Leipzig, Allemagne
+  summary_2019: Nous avons comparé des algorithmes de commande qui suivent le point de puissance maximale d’un système photovoltaïque.
+  summary_2016: Nous avons étudié l’extraction des paramètres internes des modèles à une et à deux diodes d’une cellule solaire monocristalline.
+ar:
+  root: /activities/ar/
+  nav: الأنشطة
+  title: الأنشطة العلمية والمهنية
+  intro: صور وتقارير من الورش والزيارات الصناعية، وأوراق بحثية منشورة في أعمال المؤتمرات.
+  language: لغة الصفحة
+  sections: أنواع الأنشطة
+  workshops: ورش العمل
+  conferences: المؤتمرات
+  visits: الزيارات الصناعية
+  sustain:
+    title: ورشة SUSTAIN في صفاقس
+    date: 25 و26 نوفمبر 2026 · مركز البحوث في الرقميات بصفاقس
+    description: عرضنا في الورشة عمل فريق FLOTTANT على توليد الكهرباء من مصادر الطاقة البحرية لتغذية أجهزة الاستشعار. وكرّمت الأستاذة ألفة كانون الفريق وقدّمت تجربتنا للمشاركين بوصفها قصة نجاح.
+    report: تقرير المشاركة (PDF)
+    gallery: ثلاث صور وكلمة شكر
+  visit:
+    title: زيارة InspireTech مع طلبة IIT
+    detail: سوسة · ورشة الهندسة الميكانيكية في IIT
+    description: رافقتُ طلبة السنة الثالثة من مرحلة تكوين المهندسين في الهندسة الميكانيكية بالمعهد الدولي للتكنولوجيا في زيارة ميدانية إلى شركة InspireTech.
+    link: صورة الزيارة وتفاصيل النشاط التدريسي
+  proceedings: الورقة المنشورة في أعمال المؤتمر (DOI)
+  city_2019: من 21 إلى 24 مارس 2019 · إسطنبول، تركيا
+  city_2016: من 21 إلى 24 مارس 2016 · لايبزيغ، ألمانيا
+  summary_2019: قارنّا خوارزميات التحكّم التي تتتبّع نقطة الاستطاعة القصوى في المنظومة الكهروضوئية.
+  summary_2016: درسنا كيفية استخراج المعاملات الداخلية لنموذجي الصمّام الثنائي الواحد والصمّامين لخلية شمسية أحادية البلورة.
+papers:
+  - year: 2019
+    title: "MPPT Control Strategies for Photovoltaic Applications: Algorithms and Comparative Analysis"
+    authors: Rabeb Abid, Sameh Mahjoub, Ferdaous Masmoudi, Nabil Derbel
+    doi: https://doi.org/10.1109/SSD.2019.8893172
+  - year: 2016
+    title: Single and Double Diode Models for Conventional Mono-Crystalline Solar Cell with Extraction of Internal Parameters
+    authors: Ferdaous Masmoudi, Fatma Ben Salem, Nabil Derbel
+    doi: https://doi.org/10.1109/SSD.2016.7473725

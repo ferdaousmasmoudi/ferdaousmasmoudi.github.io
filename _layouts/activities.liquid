@@ -1,0 +1,95 @@
+---
+layout: page
+---
+{% assign t = site.data.activities[page.lang] %}
+{% assign teaching = site.data.teaching[page.lang] %}
+{% assign gallery = site.data.sustain_workshop.photos | first %}
+{% assign edition = '' %}
+{% unless page.lang == 'en' %}{% assign edition = page.lang | append: '/' %}{% endunless %}
+<div class="teaching-page activities-page" lang="{{ page.lang }}" dir="{% if page.lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+  <header class="teaching-hero page-banner">
+    <h1 class="teaching-title">{{ t.title }}</h1>
+    <p class="teaching-intro">{{ t.intro }}</p>
+    <div class="teaching-navs">
+      <nav class="teaching-jump" aria-label="{{ t.sections }}">
+        <a href="#workshops">{{ t.workshops }}</a>
+        <a href="#conferences">{{ t.conferences }}</a>
+        <a href="#visits">{{ t.visits }}</a>
+      </nav>
+      {% include blog-editions.liquid root=page.edition_root current=page.lang nav_label=t.language %}
+    </div>
+  </header>
+  <section id="workshops" class="teaching-section teaching-current" aria-labelledby="workshops-title">
+    <h2 id="workshops-title">{{ t.workshops }}</h2>
+    <article id="sustain-sfax" class="teaching-card course-card course-split" aria-labelledby="sustain-title">
+      <div>
+        <p class="course-level">{{ t.sustain.date }}</p>
+        <h3 id="sustain-title">{{ t.sustain.title }}</h3>
+        <p>{{ t.sustain.description }}</p>
+        <div class="activity-links">
+          <a
+            class="course-link"
+            href="{{ '/assets/pdf/activities/sustain-sfax-2026-' | append: page.lang | append: '.pdf' | relative_url }}"
+            type="application/pdf"
+          >
+            {{- t.sustain.report -}}
+          </a>
+          <a class="course-link" href="{{ '/blog/2026/flottant-marine-sensor-energy/' | append: edition | relative_url }}#sustain-acknowledgement">
+            {{- t.sustain.gallery -}}
+          </a>
+        </div>
+      </div>
+      <figure class="course-figure">
+        <img
+          src="{{ '/assets/img/workshops/sustain-podium.webp' | relative_url }}"
+          width="1536"
+          height="1023"
+          alt="{{ gallery[page.lang].alt | escape }}"
+          decoding="async"
+        >
+        <figcaption>{{ gallery[page.lang].caption }}</figcaption>
+      </figure>
+    </article>
+  </section>
+  <section id="conferences" class="teaching-section teaching-current" aria-labelledby="conferences-title">
+    <h2 id="conferences-title">{{ t.conferences }}</h2>
+    <div class="teaching-grid">
+      {% for paper in site.data.activities.papers %}
+        {% assign location = 'city_' | append: paper.year %}
+        {% assign summary = 'summary_' | append: paper.year %}
+        <article id="ssd-{{ paper.year }}" class="teaching-card course-card conference-card">
+          <p class="course-level">{{ t[location] }}</p>
+          <h3>
+            <bdi lang="en">IEEE SSD {{ paper.year }}</bdi>
+          </h3>
+          <p class="paper-title" lang="en" dir="ltr">{{ paper.title }}</p>
+          <p>{{ t[summary] }}</p>
+          <p class="paper-authors" dir="ltr">{{ paper.authors }}</p>
+          <a class="course-link" href="{{ paper.doi }}">{{ t.proceedings }}</a>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+  <section id="visits" class="teaching-section teaching-current" aria-labelledby="visits-title">
+    <h2 id="visits-title">{{ t.visits }}</h2>
+    <article id="inspiretech" class="teaching-card course-card course-split" aria-labelledby="inspiretech-title">
+      <div>
+        <p class="course-level">{{ t.visit.detail }}</p>
+        <h3 id="inspiretech-title">{{ t.visit.title }}</h3>
+        <p>{{ t.visit.description }}</p>
+        <a class="course-link" href="{{ '/teaching/' | append: edition | relative_url }}#workshop">{{ t.visit.link }}</a>
+      </div>
+      <figure class="course-figure">
+        <img
+          src="{{ '/assets/img/workshops/inspiretech-iit.webp' | relative_url }}"
+          width="1536"
+          height="1152"
+          alt="{{ teaching.iit.workshop.photo_alt | escape }}"
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>{{ teaching.iit.workshop.photo_caption }}</figcaption>
+      </figure>
+    </article>
+  </section>
+</div>

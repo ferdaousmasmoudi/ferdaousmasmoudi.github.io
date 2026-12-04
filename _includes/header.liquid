@@ -105,9 +105,15 @@
                 </li>
               {% else %}
                 {% assign parent_link = p.permalink | remove: 'index.html' %}
+                {% assign nav_title = p.title %}
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
+                  {%- elsif p.layout == 'activities' -%}
+                    {%- assign activity_lang = page.lang | default: 'en' -%}
+                    {%- assign activity_edition = site.data.activities[activity_lang] | default: site.data.activities.en -%}
+                    {%- assign url = activity_edition.root -%}
+                    {%- assign nav_title = activity_edition.nav -%}
                   {%- elsif p.layout == 'quantiteck' and page.layout == 'quantiteck' -%}
                     {%- assign url = site.data.quantiteck[page.lang].root -%}
                   {%- elsif p.permalink contains '/blog/' -%}
@@ -116,7 +122,7 @@
                     {%- assign url = p.url -%}
                   {%- endif %}
                   <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
+                    {{- nav_title }}
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
