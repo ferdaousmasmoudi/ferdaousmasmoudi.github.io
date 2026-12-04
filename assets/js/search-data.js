@@ -44,6 +44,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
+        },{id: "nav-scientific-and-professional-activities",
+          title: "Scientific and professional activities",
+          description: "Photographs and participation reports from workshops and industry visits, alongside papers published in conference proceedings.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/activities/";
+          },
         },{id: "nav-blog",
           title: "blog",
           description: "",
