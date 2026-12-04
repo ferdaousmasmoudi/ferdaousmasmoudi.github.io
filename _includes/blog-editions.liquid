@@ -24,7 +24,7 @@
         {% assign href = include.root | append: 'ar/' %}
     {% endcase %}
     <a
-      href="{{ href | relative_url }}"
+      href="{{ href | relative_url }}{% if include.anchor %}#{{ include.anchor | escape }}{% endif %}"
       hreflang="{{ code }}"
       lang="{{ code }}"
       {% if code == include.current %}

@@ -1114,6 +1114,13 @@ main.portfolio {
   margin-block: var(--section-space);
   scroll-margin-block-start: 6rem;
 }
+.portfolio .event-acknowledgement {
+  padding: 0.85rem 1rem;
+  border-inline-start: 3px solid var(--mint);
+  border-radius: 0.4rem;
+  background: var(--surface-tint);
+  scroll-margin-block-start: 6rem;
+}
 .portfolio .event-photos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

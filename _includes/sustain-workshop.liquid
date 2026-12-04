@@ -3,6 +3,7 @@
 <section id="sustain-workshop" class="event-gallery" aria-labelledby="sustain-workshop-title">
   <h2 id="sustain-workshop-title">{{ edition.title }}</h2>
   <p>{{ edition.intro }}</p>
+  <p id="sustain-acknowledgement" class="event-acknowledgement">{{ edition.thanks }}</p>
   <div class="event-photos">
     {% for photo in workshop.photos %}
       {% assign words = photo[page.lang] %}

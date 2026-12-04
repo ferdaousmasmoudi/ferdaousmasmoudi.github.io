@@ -19,7 +19,9 @@ nav_order: 3
         The project studies how to harvest marine energy for autonomous instrumentation
         through multiphysics modelling, system identification and experimental validation.
       </p>
-      <a href="{{ '/blog/2026/flottant-marine-sensor-energy/' | relative_url }}#sustain-workshop">Photos from the SUSTAIN workshop in Sfax</a>
+      <h3>SUSTAIN workshop in Sfax</h3>
+      <p>Professor Olfa Kanoun honoured the FLOTTANT team and presented our work as a success story.</p>
+      {% include blog-editions.liquid root='/blog/2026/flottant-marine-sensor-energy/' anchor='sustain-workshop' nav_label='Workshop photographs and acknowledgement by language' %}
     </article>
 
     <article class="project-card">
